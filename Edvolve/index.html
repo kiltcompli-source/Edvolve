@@ -1,0 +1,2223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edvolve - Education that evolves with you</title>
+  <link rel="stylesheet" href="./css/design-system.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/screens.css">
+</head>
+<body class="dark-theme"> <!-- Dark mode is primary by default -->
+
+  <div id="showcase-root">
+    
+    <!-- Showcase Global Header -->
+    <header id="showcase-header">
+      <div class="showcase-brand">
+        <span style="color: var(--color-primary);">ED</span><span style="color: var(--color-secondary);">VOLVE</span>
+        <span class="showcase-brand-tag">Showcase & Design System</span>
+      </div>
+      
+      <div class="showcase-controls">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="showcase-control-btn" aria-label="Toggle dark/light mode">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <span id="theme-text">Light Mode</span>
+        </button>
+
+        <!-- Toggle View Mode -->
+        <button id="design-system-toggle" class="showcase-control-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+          <span>Design System Viewer</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- App Main Body -->
+    <div id="showcase-body">
+      
+      <!-- Router Sidebar Navigation -->
+      <nav id="showcase-sidebar">
+        <!-- Public Pages -->
+        <div class="sidebar-section">
+          <div class="sidebar-section-title">Marketing</div>
+          <ul class="sidebar-menu">
+            <li class="sidebar-item">
+              <a href="#landing" class="sidebar-link active" data-screen="landing">
+                <span>Landing Page</span>
+                <span class="sidebar-link-meta">edvolve.com</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Student Flow -->
+        <div class="sidebar-section">
+          <div class="sidebar-section-title">Student Flow</div>
+          <ul class="sidebar-menu">
+            <li class="sidebar-item">
+              <a href="#onboarding" class="sidebar-link" data-screen="onboarding">
+                <span>Onboarding Flow</span>
+                <span class="sidebar-link-meta">6 steps</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#dashboard" class="sidebar-link" data-screen="dashboard">
+                <span>Student Dashboard</span>
+                <span class="sidebar-link-meta">Home</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#library" class="sidebar-link" data-screen="library">
+                <span>Course Library</span>
+                <span class="sidebar-link-meta">Catalog</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#lesson" class="sidebar-link" data-screen="lesson">
+                <span>Lesson Viewer</span>
+                <span class="sidebar-link-meta">3 columns</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#quiz" class="sidebar-link" data-screen="quiz">
+                <span>Quiz Screen</span>
+                <span class="sidebar-link-meta">Engine</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#trace" class="sidebar-link" data-screen="trace">
+                <span>Comprehension Trace</span>
+                <span class="sidebar-link-meta">Rebuild</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#tutor" class="sidebar-link" data-screen="tutor">
+                <span>AI Tutor View</span>
+                <span class="sidebar-link-meta">Full Chat</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#groups" class="sidebar-link" data-screen="groups">
+                <span>Study Groups Page</span>
+                <span class="sidebar-link-meta">Workspace</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#progress" class="sidebar-link" data-screen="progress">
+                <span>My Progress</span>
+                <span class="sidebar-link-meta">Heatmaps</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tenant Admin -->
+        <div class="sidebar-section">
+          <div class="sidebar-section-title">Tenant Admin</div>
+          <ul class="sidebar-menu">
+            <li class="sidebar-item">
+              <a href="#admin" class="sidebar-link" data-screen="admin">
+                <span>Admin Dashboard</span>
+                <span class="sidebar-link-meta">School Space</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#grouping" class="sidebar-link" data-screen="grouping">
+                <span>AI Grouping Review</span>
+                <span class="sidebar-link-meta">Instructor</span>
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#upload" class="sidebar-link" data-screen="upload">
+                <span>Course Upload</span>
+                <span class="sidebar-link-meta">AI Intake</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Main Display Viewport -->
+      <div id="showcase-content-wrapper">
+        
+        <!-- ==========================================
+             DESIGN SYSTEM OVERLAY VIEWER
+             ========================================== */ -->
+        <div id="design-system-overlay">
+          <h1 class="ds-title" style="margin-bottom: var(--space-8);">Edvolve Design System</h1>
+          <p style="color: var(--text-secondary); margin-bottom: var(--space-48);">Unified styles, tokens, and interactives for the production showcase.</p>
+          
+          <!-- Colors -->
+          <section class="ds-section">
+            <h2 class="ds-section-title">Color Palette</h2>
+            <div class="ds-color-grid">
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: var(--color-primary);"></div>
+                <div class="ds-color-info">
+                  <div class="ds-color-name">Primary</div>
+                  <div class="ds-color-hex">#2D5BE3</div>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: var(--color-secondary);"></div>
+                <div class="ds-color-info">
+                  <div class="ds-color-name">Secondary</div>
+                  <div class="ds-color-hex">#00C896</div>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: var(--color-accent);"></div>
+                <div class="ds-color-info">
+                  <div class="ds-color-name">Accent</div>
+                  <div class="ds-color-hex">#F59E0B</div>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #0F1117;"></div>
+                <div class="ds-color-info">
+                  <div class="ds-color-name">Dark Background</div>
+                  <div class="ds-color-hex">#0F1117</div>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #1A1D2E;"></div>
+                <div class="ds-color-info">
+                  <div class="ds-color-name">Dark Surface</div>
+                  <div class="ds-color-hex">#1A1D2E</div>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #252840;"></div>
+                <div class="ds-color-info">
+                  <div class="ds-color-name">Dark Surface 2</div>
+                  <div class="ds-color-hex">#252840</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Typography -->
+          <section class="ds-section">
+            <h2 class="ds-section-title">Typography Scale</h2>
+            <div class="ds-type-row">
+              <div class="ds-type-label">H1 (Hero Heading)</div>
+              <div class="ds-type-preview"><h1>Education that evolves with you</h1></div>
+            </div>
+            <div class="ds-type-row">
+              <div class="ds-type-label">H2 (Section Heading)</div>
+              <div class="ds-type-preview"><h2>Your mastery across all topics</h2></div>
+            </div>
+            <div class="ds-type-row">
+              <div class="ds-type-label">H3 (Subsection)</div>
+              <div class="ds-type-preview"><h3>Gradient Descent</h3></div>
+            </div>
+            <div class="ds-type-row">
+              <div class="ds-type-label">Body Text</div>
+              <div class="ds-type-preview"><p>Every student learns differently. Edvolve uses localized AI modules to customize prerequisites, explanation styles, and peer team activities automatically.</p></div>
+            </div>
+          </section>
+
+          <!-- Buttons & Interactive elements -->
+          <section class="ds-section">
+            <h2 class="ds-section-title">Buttons & States</h2>
+            <div class="ds-buttons-flex">
+              <button class="btn btn-primary">Primary Filled</button>
+              <button class="btn btn-secondary">Secondary Filled</button>
+              <button class="btn btn-ghost">Ghost Button</button>
+              <button class="btn btn-outline-primary">Outline Primary</button>
+              <button class="btn btn-primary animated-pulse-glow">AI Pulse Glow</button>
+            </div>
+          </section>
+
+          <!-- Opportunity Badge Frame -->
+          <section class="ds-section">
+            <h2 class="ds-section-title">Strengths & Opportunities (No Failure Badges)</h2>
+            <p style="color: var(--text-secondary); margin-bottom: var(--space-16);">Weaknesses are framed strictly as opportunities with upward arrows to encourage progress.</p>
+            <div style="display: flex; gap: var(--space-12); align-items: center;">
+              <span class="badge badge-mastery-high">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Mastered: Python Basics
+              </span>
+              <span class="badge badge-mastery-mid">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                Improving: Linear Regression
+              </span>
+              <span class="badge badge-mastery-low">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+                Opportunity: Backpropagation
+              </span>
+            </div>
+          </section>
+        </div>
+
+        <!-- ==========================================
+             SCREEN 1: LANDING PAGE (edvolve.com)
+             ========================================== -->
+        <section id="screen-landing" class="screen-container active">
+          <!-- Local Sticky Navigation Mockup -->
+          <div class="landing-nav">
+            <div class="landing-nav-logo">
+              <span style="color: var(--color-primary);">ED</span><span style="color: var(--color-secondary);">VOLVE</span>
+            </div>
+            <div class="landing-nav-links">
+              <a href="#features">Features</a>
+              <a href="#schools">For Schools</a>
+              <a href="#courses">Courses</a>
+              <a href="#pricing">Pricing</a>
+            </div>
+            <div class="landing-nav-actions">
+              <button class="btn btn-ghost" style="min-height: 36px; padding: 6px 16px;">Log In</button>
+              <button class="btn btn-primary" style="min-height: 36px; padding: 6px 16px;">Start Free</button>
+            </div>
+            <button class="landing-hamburger-menu" aria-label="Toggle menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+          </div>
+
+          <!-- Hero Section -->
+          <div class="landing-hero">
+            <canvas id="neural-net-canvas"></canvas>
+            <div class="landing-hero-content">
+              <h1 class="landing-hero-title">Education that<br><span style="color: var(--color-secondary);">evolves with you</span></h1>
+              <p class="landing-hero-subtitle">Every student learns differently. Edvolve adapts to your style, pace, and knowledge gaps in real time.</p>
+              <div class="landing-hero-ctas">
+                <button class="btn btn-primary btn-onboarding-trigger">Start Learning Free</button>
+                <button class="btn btn-ghost">For Schools</button>
+              </div>
+            </div>
+            <!-- Showcase Mockup Preview Floating -->
+            <div class="landing-hero-preview animated-float">
+              <div class="preview-shell">
+                <div class="preview-header">
+                  <div class="dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+                  <div class="address">alex.edvolve.com/dashboard</div>
+                </div>
+                <div class="preview-body">
+                  <div style="font-size: 11px; font-weight: 600; text-transform: uppercase; color: var(--color-secondary); margin-bottom: 4px;">AI Learning Insight</div>
+                  <p style="font-size: 12px; color: var(--text-primary); line-height: 1.4; margin-bottom: 8px;">Alex struggled with <b>Backpropagation</b>. I have prepared an example-based explanation using the chain rule.</p>
+                  <div class="progress-container" style="height: 6px; margin-bottom: 6px;"><div class="progress-bar" style="width: 64%;"></div></div>
+                  <div style="display: flex; justify-content: space-between; font-size: 10px; color: var(--text-secondary);">
+                    <span>Gradient Descent - Part 2</span>
+                    <span>64% Mastered</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- How It Works Section -->
+          <div class="landing-works" id="features">
+            <div class="landing-section-header">
+              <div class="badge badge-track">System</div>
+              <h2>How Edvolve Works</h2>
+              <p>Three core stages building a dynamic learning loop for learners.</p>
+            </div>
+            
+            <div class="landing-works-grid">
+              <div class="works-card">
+                <div class="works-card-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <h3>1. Learn</h3>
+                <p>Access structured tech paths or upload textbooks. The AI parses layouts immediately.</p>
+              </div>
+              
+              <div class="works-card">
+                <div class="works-card-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                </div>
+                <h3>2. AI Analyses</h3>
+                <p>Every quiz answer, hint, and chat builds a real-time comprehension map.</p>
+              </div>
+
+              <div class="works-card">
+                <div class="works-card-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                </div>
+                <h3>3. Adapts</h3>
+                <p>Content explanation vectors, study circles, and speeds adapt to your profile.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature Cards Grid (2 rows x 3 columns) -->
+          <div class="landing-features">
+            <div class="landing-section-header">
+              <h2>Features Designed for Growth</h2>
+              <p>Custom tools engineered to replace frustrating failure loops with rapid master trajectories.</p>
+            </div>
+            
+            <div class="landing-features-grid">
+              <div class="card card-hover feature-item">
+                <div style="color: var(--color-primary); margin-bottom: 12px;">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                </div>
+                <h3>AI Tutor That Knows You</h3>
+                <p>A customized coach responding in your preferred learning style (analogy, math, or visual).</p>
+              </div>
+              <div class="card card-hover feature-item">
+                <div style="color: var(--color-primary); margin-bottom: 12px;">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                </div>
+                <h3>Comprehension Trace</h3>
+                <p>Traces quiz mistakes back to exact prerequisite blocks, building recovery loops immediately.</p>
+              </div>
+              <div class="card card-hover feature-item">
+                <div style="color: var(--color-primary); margin-bottom: 12px;">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                </div>
+                <h3>Smart Group Formation</h3>
+                <p>Groups complementary peers based on mastery skills so students teach and learn together.</p>
+              </div>
+              <div class="card card-hover feature-item">
+                <div style="color: var(--color-primary); margin-bottom: 12px;">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                </div>
+                <h3>Content Upload Pipeline</h3>
+                <p>Upload PDFs, slides, or URLs. Our pipeline builds custom modules and quizzes in minutes.</p>
+              </div>
+              <div class="card card-hover feature-item">
+                <div style="color: var(--color-primary); margin-bottom: 12px;">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="12 8 8 12 12 16 16 12 12 8"></polygon></svg>
+                </div>
+                <h3>Mastery Maps</h3>
+                <p>Clear, responsive progress charts mapping your current level across syllabus vectors.</p>
+              </div>
+              <div class="card card-hover feature-item">
+                <div style="color: var(--color-primary); margin-bottom: 12px;">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <h3>Spaced Repetition</h3>
+                <p>Strategic review queues calculated to secure facts to long-term memory surfaces.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Proof Section -->
+          <div class="landing-social" id="schools">
+            <p class="social-headline">TRUSTED BY SCHOOLS AND LEARNERS ACROSS THE GLOBE</p>
+            <div class="logo-row">
+              <span class="logo-placeholder">NAIROBI TECH</span>
+              <span class="logo-placeholder">LAGOS ACADEMY</span>
+              <span class="logo-placeholder">CAPE TOWN UNI</span>
+              <span class="logo-placeholder">KAMPALA ED</span>
+              <span class="logo-placeholder">IBADAN POLY</span>
+            </div>
+          </div>
+
+          <!-- Pricing Section -->
+          <div class="landing-pricing" id="pricing">
+            <div class="landing-section-header">
+              <h2>Simple, Transparent Pricing</h2>
+              <p>Choose the model that fits your institutional or individual goals.</p>
+              
+              <!-- Toggle -->
+              <div class="pricing-toggle-wrap">
+                <span>Monthly</span>
+                <button class="pricing-toggle-btn" id="pricing-period-toggle" aria-label="Toggle billing cycle">
+                  <span class="toggle-dot"></span>
+                </button>
+                <span>Annual <span style="color: var(--color-secondary); font-size: 11px;">(Save 20%)</span></span>
+              </div>
+            </div>
+
+            <!-- School Tiers -->
+            <div class="pricing-grid">
+              <div class="card pricing-card">
+                <div class="tier-name">Starter</div>
+                <div class="tier-price" data-monthly="49" data-annual="39">$49<span>/mo</span></div>
+                <div class="tier-limit">Up to 100 students</div>
+                <ul class="tier-features">
+                  <li><span class="check-icon">✓</span> Core dashboard analytics</li>
+                  <li><span class="check-icon">✓</span> Syllabus generator</li>
+                  <li><span class="check-icon">✓</span> Standard AI grouping</li>
+                  <li><span class="dash-icon">—</span> Custom branding</li>
+                  <li><span class="dash-icon">—</span> Dedicated manager</li>
+                </ul>
+                <button class="btn btn-ghost" style="width: 100%; margin-top: 24px;">Get Started</button>
+              </div>
+              
+              <div class="card pricing-card pricing-card-highlighted">
+                <div class="tier-name">Growth</div>
+                <div class="tier-price" data-monthly="99" data-annual="79">$99<span>/mo</span></div>
+                <div class="tier-limit">Up to 500 students</div>
+                <ul class="tier-features">
+                  <li><span class="check-icon">✓</span> Core dashboard analytics</li>
+                  <li><span class="check-icon">✓</span> Syllabus generator</li>
+                  <li><span class="check-icon">✓</span> Standard AI grouping</li>
+                  <li><span class="check-icon">✓</span> Custom branding</li>
+                  <li><span class="dash-icon">—</span> Dedicated manager</li>
+                </ul>
+                <button class="btn btn-primary" style="width: 100%; margin-top: 24px;">Get Started</button>
+              </div>
+
+              <div class="card pricing-card">
+                <div class="tier-name">Enterprise</div>
+                <div class="tier-price" style="font-size: 32px; padding: 18px 0;">Custom</div>
+                <div class="tier-limit">Unlimited students</div>
+                <ul class="tier-features">
+                  <li><span class="check-icon">✓</span> Core dashboard analytics</li>
+                  <li><span class="check-icon">✓</span> Syllabus generator</li>
+                  <li><span class="check-icon">✓</span> Standard AI grouping</li>
+                  <li><span class="check-icon">✓</span> Custom branding</li>
+                  <li><span class="check-icon">✓</span> Dedicated manager</li>
+                </ul>
+                <button class="btn btn-ghost" style="width: 100%; margin-top: 24px;">Contact Sales</button>
+              </div>
+            </div>
+
+            <!-- Learner pricing -->
+            <div class="learner-pricing-wrap" id="courses">
+              <h3 style="text-align: center; margin-bottom: 24px;">For Individual Learners</h3>
+              <div class="learner-pricing-row">
+                <div class="card learner-card">
+                  <h4>Free Tier</h4>
+                  <p style="color: var(--text-secondary); font-size: 13px;">Basic courses, ads supported, no certification.</p>
+                  <div class="price">$0</div>
+                  <button class="btn btn-ghost" style="width: 100%;">Enroll Free</button>
+                </div>
+                <div class="card learner-card pro">
+                  <h4>Pro Learner</h4>
+                  <p style="color: var(--text-secondary); font-size: 13px;">Full catalogue, AI Tutor, Mastery Certifications.</p>
+                  <div class="price" data-monthly="15" data-annual="12">$15<span>/mo</span></div>
+                  <button class="btn btn-primary" style="width: 100%;">Go Pro</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Accordion FAQ -->
+            <div class="landing-faq">
+              <h3 style="text-align: center; margin-bottom: 32px;">Frequently Asked Questions</h3>
+              <div class="faq-accordion-group">
+                <div class="faq-item">
+                  <button class="faq-trigger">
+                    <span>How does the AI personalization customize content?</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                  <div class="faq-content">
+                    <p>Our localized models analyze response latency, hints used, and concept mapping levels. They then adapt the complexity of descriptions and quizzes to matching student categories.</p>
+                  </div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-trigger">
+                    <span>Can we upload custom school textbooks?</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                  <div class="faq-content">
+                    <p>Yes. The administrator can drag and drop PDFs, slides, and videos in the management page. The AI processes, outlines, and generates study maps directly.</p>
+                  </div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-trigger">
+                    <span>What is a Comprehension Trace?</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                  <div class="faq-content">
+                    <p>It is an diagnostic node model that charts prerequisites. If a student fails a quiz step, the trace identifies where they got confused and redirects them to a specialized bridge exercise.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonials -->
+          <div class="landing-testimonials">
+            <h3 style="text-align: center; margin-bottom: 32px;">Voices of Edvolve</h3>
+            <div class="testimonials-grid">
+              <div class="card testimonial-card">
+                <p>"Edvolve changed our programming classroom. The AI groupings make group projects run themselves. Students with code backgrounds help those who are just building their structures."</p>
+                <div class="testimonial-user">
+                  <div class="t-avatar" style="background-color: var(--color-primary);">AM</div>
+                  <div class="t-info">
+                    <div class="t-name">Alex Mwangi</div>
+                    <div class="t-role">Lecturer — Kenya</div>
+                  </div>
+                </div>
+              </div>
+              <div class="card testimonial-card">
+                <p>"The Comprehension Trace system is fantastic. Instead of failing and feeling stuck, the system caught that I had missed basic calculus rules and spent 10 minutes rebuilding my foundations."</p>
+                <div class="testimonial-user">
+                  <div class="t-avatar" style="background-color: var(--color-secondary);">SK</div>
+                  <div class="t-info">
+                    <div class="t-name">Dr. Sarah Kimani</div>
+                    <div class="t-role">CS Student — Uganda</div>
+                  </div>
+                </div>
+              </div>
+              <div class="card testimonial-card">
+                <p>"Integrating Edvolve across our schools has allowed us to support students individually without placing additional work burdens on our teachers. The metrics are clean and immediately actionable."</p>
+                <div class="testimonial-user">
+                  <div class="t-avatar" style="background-color: var(--color-accent);">JO</div>
+                  <div class="t-info">
+                    <div class="t-name">James Okonkwo</div>
+                    <div class="t-role">Principal — Nigeria</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Final CTA -->
+          <div class="landing-final-cta">
+            <h2>Start your learning evolution today</h2>
+            <p>Empower your studies or school with personalized guidance built around you.</p>
+            <div class="final-cta-btns">
+              <button class="btn btn-secondary btn-onboarding-trigger">Start Learning</button>
+              <button class="btn btn-ghost" style="border-color: #FFFFFF; color: #FFFFFF;">Contact Sales</button>
+            </div>
+          </div>
+
+          <!-- Footer -->
+          <footer class="landing-footer">
+            <div class="footer-grid">
+              <div class="footer-col">
+                <div class="logo" style="font-weight: 700; color: #FFFFFF; margin-bottom: 12px;">EDVOLVE</div>
+                <p style="font-size: 13px; color: var(--text-secondary);">Education that evolves with you.</p>
+              </div>
+              <div class="footer-col">
+                <h4>Product</h4>
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#courses">Courses</a>
+              </div>
+              <div class="footer-col">
+                <h4>For Schools</h4>
+                <a href="#schools">Tenant Portal</a>
+                <a href="#features">AI Grouping</a>
+                <a href="#features">Analytics</a>
+              </div>
+              <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+              </div>
+            </div>
+            <div class="footer-bottom">
+              <span>© 2026 Edvolve. All rights reserved.</span>
+              <div class="social-icons">
+                <a href="#" aria-label="LinkedIn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="#" aria-label="GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+              </div>
+            </div>
+          </footer>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 2: STUDENT ONBOARDING FLOW
+             ========================================== -->
+        <section id="screen-onboarding" class="screen-container">
+          <div class="ob-wrapper">
+            <!-- Onboarding Header -->
+            <div class="ob-header">
+              <span class="ob-logo" style="color: var(--color-primary); font-weight: 700;">EDVOLVE</span>
+            </div>
+
+            <!-- Onboarding Panels Host -->
+            <div class="ob-panels-container">
+              
+              <!-- 2a: Role Selection -->
+              <div class="ob-panel active" id="ob-step-1">
+                <h2 style="text-align: center; margin-bottom: var(--space-8);">Welcome to Edvolve</h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: var(--space-32);">Let's personalize your learning experience. Select your role:</p>
+                <div class="ob-role-options">
+                  <div class="card card-hover ob-role-card" data-role="learner">
+                    <div class="role-icon" style="color: var(--color-primary);">
+                      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <h3>I am an individual learner</h3>
+                    <p>Access Edvolve's course catalog directly and progress at your own pace.</p>
+                  </div>
+                  <div class="card card-hover ob-role-card" data-role="school">
+                    <div class="role-icon" style="color: var(--color-secondary);">
+                      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                    </div>
+                    <h3>I am joining my school</h3>
+                    <p>Connect with your classmates, join study modules, and sync with teachers.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2b: Account Creation -->
+              <div class="ob-panel" id="ob-step-2">
+                <h2 style="text-align: center; margin-bottom: var(--space-8);">Create Account</h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: var(--space-24);">Register to sync your diagnostics and milestones across devices.</p>
+                <form id="ob-register-form" style="max-width: 400px; margin: 0 auto;" onsubmit="return false;">
+                  <div class="input-group">
+                    <label class="input-label" for="ob-name">Full Name</label>
+                    <input type="text" id="ob-name" class="input-field" placeholder="Alex Mwangi" required>
+                  </div>
+                  <div class="input-group">
+                    <label class="input-label" for="ob-email">Email Address</label>
+                    <input type="email" id="ob-email" class="input-field" placeholder="alex@example.com" required>
+                  </div>
+                  <div class="input-group" style="position: relative;">
+                    <label class="input-label" for="ob-pass">Password</label>
+                    <input type="password" id="ob-pass" class="input-field" placeholder="••••••••" required>
+                  </div>
+                  <div style="display: flex; align-items: center; gap: 8px; margin-bottom: var(--space-24);">
+                    <input type="checkbox" id="ob-terms" style="width: 18px; height: 18px;" required>
+                    <label for="ob-terms" style="font-size: 13px; color: var(--text-secondary);">I agree to the Terms of Service & Privacy Policy</label>
+                  </div>
+                  <button type="submit" class="btn btn-primary" style="width: 100%;" id="ob-btn-register">Create Account</button>
+                </form>
+                
+                <div style="text-align: center; margin: var(--space-24) 0; color: var(--text-muted); font-size: 13px;">OR SIGN IN WITH</div>
+                <div style="display: flex; justify-content: center; gap: 16px;">
+                  <button class="btn btn-ghost" style="min-height: 38px; padding: 6px 16px;">Google</button>
+                  <button class="btn btn-ghost" style="min-height: 38px; padding: 6px 16px;">GitHub</button>
+                </div>
+              </div>
+
+              <!-- 2c: Diagnostic Quiz Intro -->
+              <div class="ob-panel" id="ob-step-3">
+                <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+                  <div class="ob-diagnostic-illustration">
+                    <svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--color-primary);"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                  </div>
+                  <h2 style="margin-bottom: var(--space-12);">Before we build your learning path, let's see what you already know.</h2>
+                  <p style="color: var(--text-secondary); margin-bottom: var(--space-32);">This diagnostic helps us estimate your baseline knowledge. It takes about 5 minutes, and there are no wrong answers. We focus on opportunity, not scores.</p>
+                  <button class="btn btn-primary btn-ob-start-quiz" style="min-width: 200px;">Start Diagnostic Quiz</button>
+                  <div style="margin-top: var(--space-16);">
+                    <button class="btn-text btn-ob-skip-quiz">Skip Diagnostic (Start Fresh)</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2d: Diagnostic Quiz In Progress -->
+              <div class="ob-panel" id="ob-step-4">
+                <div class="ob-quiz-shell">
+                  <div class="ob-quiz-meta" style="display: flex; justify-content: space-between; font-size: 13px; color: var(--text-secondary); margin-bottom: var(--space-12);">
+                    <span>Topic: <b>Machine Learning Basics</b></span>
+                    <span id="ob-quiz-progress-text">Question 1 of 5</span>
+                  </div>
+                  <div class="progress-container" style="margin-bottom: var(--space-24); height: 6px;">
+                    <div class="progress-bar" id="ob-quiz-progress-bar" style="width: 20%;"></div>
+                  </div>
+                  
+                  <div class="card ob-question-card" style="margin-bottom: var(--space-24);">
+                    <h3 id="ob-question-text" style="font-size: 18px; font-weight: 500;">What is gradient descent?</h3>
+                  </div>
+
+                  <div class="ob-answer-options" id="ob-answer-options-container">
+                    <!-- Javascript will load this dynamically -->
+                  </div>
+
+                  <div style="text-align: center; margin-top: 16px;">
+                    <button class="btn-text" style="font-size: 13px;" id="ob-hint-toggle">I am not sure — show hint</button>
+                    <div id="ob-hint-card" class="card card-ai" style="display: none; margin-top: 12px; padding: 12px 16px; font-size: 13px; text-align: left; background-color: rgba(45, 91, 227, 0.05);">
+                      💡 <b>Hint:</b> Think about walking down a foggy hill. You take steps in the direction that goes down steepest.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2e: Processing Results -->
+              <div class="ob-panel" id="ob-step-5">
+                <div style="max-width: 500px; margin: 0 auto; text-align: center;">
+                  <!-- AI Avatar Pulse -->
+                  <div class="ob-ai-pulse-wrapper">
+                    <div class="ob-ai-avatar animated-pulse-glow">
+                      AI
+                    </div>
+                  </div>
+                  <h2 style="margin-bottom: var(--space-12);">Edvolve AI is building your personal learning profile...</h2>
+                  
+                  <ul class="ob-processing-list">
+                    <li id="proc-step-1" class="proc-step"><span class="icon">⌛</span> Analyzing your answers...</li>
+                    <li id="proc-step-2" class="proc-step"><span class="icon">⌛</span> Mapping your strengths...</li>
+                    <li id="proc-step-3" class="proc-step"><span class="icon">⌛</span> Identifying your opportunities...</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- 2f: Profile Ready -->
+              <div class="ob-panel" id="ob-step-6">
+                <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+                  <!-- Confetti burst target -->
+                  <div class="celebration-badge" style="color: var(--color-secondary); font-size: 48px; margin-bottom: 8px;">🎉</div>
+                  <h2 style="margin-bottom: var(--space-8);">Your learning profile is ready, <span id="ob-profile-name">Alex</span>.</h2>
+                  <p style="color: var(--text-secondary); margin-bottom: var(--space-24);">We've analyzed your results and mapped a tailored curriculum path.</p>
+
+                  <div class="card ob-profile-card" style="text-align: left; margin-bottom: var(--space-32);">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-24);">
+                      <div>
+                        <h4 style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-secondary); margin-bottom: 12px;">Strong Areas</h4>
+                        <ul class="ob-profile-list" id="ob-profile-strong-list">
+                          <!-- javascript values -->
+                        </ul>
+                      </div>
+                      <div>
+                        <h4 style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-secondary); margin-bottom: 12px;">Opportunities</h4>
+                        <ul class="ob-profile-list" id="ob-profile-weak-list">
+                          <!-- javascript values -->
+                        </ul>
+                      </div>
+                    </div>
+                    <div style="margin-top: var(--space-24); border-top: 0.5px solid var(--border-color); padding-top: var(--space-16); display: flex; justify-content: space-between; align-items: center;">
+                      <div>
+                        <span style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Learning Style</span>
+                        <div style="font-size: 14px; font-weight: 600; color: var(--text-primary);">Visual & Example-based</div>
+                      </div>
+                      <div>
+                        <span style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Starting Course</span>
+                        <div style="font-size: 14px; font-weight: 600; color: var(--color-primary);">ML Fundamentals</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <button class="btn btn-primary btn-ob-finish" style="min-width: 200px;">Start Learning</button>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Onboarding Dots Progress -->
+            <div class="ob-footer-dots">
+              <span class="ob-dot active" data-step="1"></span>
+              <span class="ob-dot" data-step="2"></span>
+              <span class="ob-dot" data-step="3"></span>
+              <span class="ob-dot" data-step="4"></span>
+              <span class="ob-dot" data-step="5"></span>
+              <span class="ob-dot" data-step="6"></span>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 3: STUDENT DASHBOARD
+             ========================================== -->
+        <section id="screen-dashboard" class="screen-container">
+          <div class="app-dashboard-layout">
+            <!-- Sidebar duplicate for showcase design integration -->
+            <aside class="dashboard-nav-sidebar">
+              <div class="d-brand">EDVOLVE</div>
+              <ul class="d-menu">
+                <li class="active"><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#library">My Courses</a></li>
+                <li><a href="#tutor">AI Tutor</a></li>
+                <li><a href="#groups">Study Groups</a></li>
+                <li><a href="#progress">My Progress</a></li>
+              </ul>
+              <div class="d-user-footer">
+                <div class="user-avatar-circle">AM</div>
+                <div class="user-details">
+                  <div class="name">Alex Mwangi</div>
+                  <div class="badge badge-track" style="font-size: 9px; padding: 2px 6px;">Student</div>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Main Work Panel -->
+            <div class="dashboard-main">
+              <!-- Sticky top navbar -->
+              <div class="dashboard-topbar">
+                <div class="page-title">Student Dashboard</div>
+                <div style="display: flex; align-items: center; gap: 16px;">
+                  <div class="streak-indicator">
+                    <span>🔥 7 Days</span>
+                  </div>
+                  <div class="notification-indicator">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                    <span class="dot"></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Content Scroll Grid -->
+              <div class="dashboard-content-scroll">
+                
+                <!-- Welcome Section -->
+                <div style="margin-bottom: var(--space-24); display: flex; justify-content: space-between; align-items: baseline;">
+                  <div>
+                    <h2>Welcome back, Alex.</h2>
+                    <p style="color: var(--text-secondary);">You are on a 7 day streak. Keep going! 🔥</p>
+                  </div>
+                  <span style="font-size: 13px; color: var(--text-muted);">Saturday, May 30, 2026</span>
+                </div>
+
+                <!-- Main dashboard content splits -->
+                <div class="dashboard-columns-grid">
+                  
+                  <div class="col-left">
+                    <!-- Continue Learning Card -->
+                    <div class="card card-hover d-continue-card">
+                      <div class="d-continue-left">
+                        <!-- Thumbnail placeholder image -->
+                        <div class="d-thumb-placeholder">
+                          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        </div>
+                      </div>
+                      <div class="d-continue-right">
+                        <span class="badge badge-track" style="margin-bottom: 8px;">DATA & AI</span>
+                        <h3>Machine Learning Fundamentals</h3>
+                        <p style="color: var(--text-secondary); font-size: 13px; margin-bottom: 12px;">Current Lesson: <b>Gradient Descent — Part 2</b></p>
+                        <div style="display: flex; align-items: center; justify-content: space-between; font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">
+                          <span>64% Completed</span>
+                          <span>12 minutes remaining</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin-bottom: 16px;">
+                          <div class="progress-bar" style="width: 64%;"></div>
+                        </div>
+                        <button class="btn btn-primary d-btn-continue">Continue Learning</button>
+                      </div>
+                    </div>
+
+                    <!-- AI Insight Card -->
+                    <div class="card card-ai d-ai-insight-card">
+                      <div style="display: flex; gap: var(--space-12); align-items: flex-start; margin-bottom: var(--space-16);">
+                        <div class="ai-avatar-circle small">AI</div>
+                        <div class="ai-insight-text">
+                          <p style="margin-bottom: 0; font-size: 14px; color: var(--text-primary);">"Welcome back Alex. Last session you struggled with <b>backpropagation</b>. I have prepared a new explanation I think will click for you. Let's tackle it today before moving forward."</p>
+                        </div>
+                      </div>
+                      <div style="display: flex; gap: 12px; margin-left: 44px;">
+                        <button class="btn btn-primary d-btn-work-now" style="min-height: 36px; padding: 6px 14px;">Work on this now</button>
+                        <button class="btn btn-ghost" style="min-height: 36px; padding: 6px 14px;">Continue where I left off</button>
+                      </div>
+                    </div>
+
+                    <!-- Mastery Maps circular rings -->
+                    <div class="dashboard-section-wrap">
+                      <h3 style="margin-bottom: var(--space-16);">Your Mastery Across Topics</h3>
+                      <div class="d-mastery-grid">
+                        <div class="mastery-circle-card" data-topic="Python Basics">
+                          <svg class="progress-ring-svg" width="64" height="64">
+                            <circle class="progress-ring-circle-bg" stroke-width="4" fill="transparent" r="28" cx="32" cy="32"/>
+                            <circle class="progress-ring-circle" stroke="var(--color-secondary)" stroke-width="4" fill="transparent" r="28" cx="32" cy="32" style="stroke-dashoffset: 44;"/>
+                          </svg>
+                          <span class="mastery-percent">88%</span>
+                          <span class="mastery-label">Python Basics</span>
+                        </div>
+                        <div class="mastery-circle-card" data-topic="Statistics">
+                          <svg class="progress-ring-svg" width="64" height="64">
+                            <circle class="progress-ring-circle-bg" stroke-width="4" fill="transparent" r="28" cx="32" cy="32"/>
+                            <circle class="progress-ring-circle" stroke="var(--color-secondary)" stroke-width="4" fill="transparent" r="28" cx="32" cy="32" style="stroke-dashoffset: 76;"/>
+                          </svg>
+                          <span class="mastery-percent">72%</span>
+                          <span class="mastery-label">Statistics</span>
+                        </div>
+                        <div class="mastery-circle-card" data-topic="Linear Regression">
+                          <svg class="progress-ring-svg" width="64" height="64">
+                            <circle class="progress-ring-circle-bg" stroke-width="4" fill="transparent" r="28" cx="32" cy="32"/>
+                            <circle class="progress-ring-circle" stroke="var(--color-accent)" stroke-width="4" fill="transparent" r="28" cx="32" cy="32" style="stroke-dashoffset: 96;"/>
+                          </svg>
+                          <span class="mastery-percent">65%</span>
+                          <span class="mastery-label">Linear Regression</span>
+                        </div>
+                        <div class="mastery-circle-card" data-topic="Gradient Descent">
+                          <svg class="progress-ring-svg" width="64" height="64">
+                            <circle class="progress-ring-circle-bg" stroke-width="4" fill="transparent" r="28" cx="32" cy="32"/>
+                            <circle class="progress-ring-circle" stroke="var(--color-accent)" stroke-width="4" fill="transparent" r="28" cx="32" cy="32" style="stroke-dashoffset: 171;"/>
+                          </svg>
+                          <span class="mastery-percent">38%</span>
+                          <span class="mastery-label">Gradient Descent</span>
+                        </div>
+                        <div class="mastery-circle-card" data-topic="Neural Networks">
+                          <svg class="progress-ring-svg" width="64" height="64">
+                            <circle class="progress-ring-circle-bg" stroke-width="4" fill="transparent" r="28" cx="32" cy="32"/>
+                            <circle class="progress-ring-circle" stroke="var(--color-accent)" stroke-width="4" fill="transparent" r="28" cx="32" cy="32" style="stroke-dashoffset: 125;"/>
+                          </svg>
+                          <span class="mastery-percent">55%</span>
+                          <span class="mastery-label">Neural Nets</span>
+                        </div>
+                        <div class="mastery-circle-card" data-topic="Backpropagation">
+                          <svg class="progress-ring-svg" width="64" height="64">
+                            <circle class="progress-ring-circle-bg" stroke-width="4" fill="transparent" r="28" cx="32" cy="32"/>
+                            <circle class="progress-ring-circle" stroke="var(--color-error)" stroke-width="4" fill="transparent" r="28" cx="32" cy="32" style="stroke-dashoffset: 213;"/>
+                          </svg>
+                          <span class="mastery-percent">24%</span>
+                          <span class="mastery-label">Backprop</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Right Sidebar Widgets -->
+                  <div class="col-right">
+                    <!-- Study Groups Widget -->
+                    <div class="card d-group-widget" style="margin-bottom: var(--space-24);">
+                      <h4 style="margin-bottom: 12px; font-size: 14px;">Study Group</h4>
+                      <div style="font-size: 16px; font-weight: 600; color: var(--text-primary); margin-bottom: 8px;">The Neural Nets</div>
+                      <div class="avatar-stack" style="display: flex; margin-bottom: 12px;">
+                        <span class="avatar-stacked" style="background-color: var(--color-primary);">AM</span>
+                        <span class="avatar-stacked" style="background-color: var(--color-secondary); margin-left: -8px;">KO</span>
+                        <span class="avatar-stacked" style="background-color: var(--color-accent); margin-left: -8px;">AT</span>
+                      </div>
+                      <ul style="list-style: none; font-size: 12px; color: var(--text-secondary); margin-bottom: 16px; display: flex; flex-direction: column; gap: 4px;">
+                        <li>• Alex Mwangi (Python Lead)</li>
+                        <li>• Kevin Ochieng (Stats Lead)</li>
+                        <li>• Aisha Tanaka (Neural Nets Lead)</li>
+                      </ul>
+                      <div style="font-size: 11px; color: var(--color-secondary); display: flex; align-items: center; gap: 4px; margin-bottom: var(--space-16);">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        Kevin shared a note 2 hours ago
+                      </div>
+                      <button class="btn btn-ghost" style="width: 100%; min-height: 38px;" id="d-btn-group-workspace">Open Group Workspace</button>
+                    </div>
+
+                    <!-- Recent Activity Feed -->
+                    <div class="d-activity-feed">
+                      <h4 style="margin-bottom: 16px; font-size: 14px;">Recent Activity</h4>
+                      <div class="d-activity-list">
+                        <div class="activity-item">
+                          <span class="activity-icon font-badge green">✓</span>
+                          <div class="activity-body">
+                            <div class="title">Completed quiz — Linear Regression</div>
+                            <div class="meta">Score: 78% · Yesterday</div>
+                          </div>
+                        </div>
+                        <div class="activity-item">
+                          <span class="activity-icon font-badge indigo">🤖</span>
+                          <div class="activity-body">
+                            <div class="title">AI Tutor Session</div>
+                            <div class="meta">14 messages · 2 days ago</div>
+                          </div>
+                        </div>
+                        <div class="activity-item">
+                          <span class="activity-icon font-badge green">✓</span>
+                          <div class="activity-body">
+                            <div class="title">Lesson completed — Gradient Descent Part 1</div>
+                            <div class="meta">3 days ago</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 4: COURSE LIBRARY
+             ========================================== -->
+        <section id="screen-library" class="screen-container">
+          <div class="app-library-layout">
+            
+            <!-- Left filters panel -->
+            <div class="lib-filter-sidebar">
+              <div class="search-wrap">
+                <input type="text" placeholder="Search courses, topics..." class="input-field" style="width: 100%;">
+              </div>
+              
+              <div class="filter-section">
+                <div class="filter-section-title">Tracks</div>
+                <ul class="filter-list">
+                  <li><button class="filter-btn active">All Courses</button></li>
+                  <li><button class="filter-btn">Foundation</button></li>
+                  <li><button class="filter-btn">Data & AI</button></li>
+                  <li><button class="filter-btn">Engineering</button></li>
+                  <li><button class="filter-btn">Security</button></li>
+                </ul>
+              </div>
+
+              <div class="filter-section">
+                <div class="filter-section-title">Difficulty</div>
+                <ul class="filter-list">
+                  <li><button class="filter-btn active">All</button></li>
+                  <li><button class="filter-btn">Beginner</button></li>
+                  <li><button class="filter-btn">Intermediate</button></li>
+                  <li><button class="filter-btn">Advanced</button></li>
+                </ul>
+              </div>
+
+              <div class="filter-section">
+                <div class="filter-section-title">Duration</div>
+                <ul class="filter-list">
+                  <li><button class="filter-btn active">Any</button></li>
+                  <li><button class="filter-btn">Under 5 hours</button></li>
+                  <li><button class="filter-btn">5–20 hours</button></li>
+                  <li><button class="filter-btn">20+ hours</button></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Right course grid -->
+            <div class="lib-main-grid">
+              
+              <!-- Featured row at top -->
+              <div class="lib-featured-section">
+                <h2 style="margin-bottom: var(--space-16);">Featured Syllabus</h2>
+                <div class="featured-card card card-hover">
+                  <div class="feat-img">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                  </div>
+                  <div class="feat-body">
+                    <div style="display: flex; gap: var(--space-8); margin-bottom: 6px;">
+                      <span class="badge badge-ai">AI Personalized</span>
+                      <span class="badge badge-track" style="color: var(--color-secondary); border-color: var(--color-secondary);">Data & AI</span>
+                    </div>
+                    <h3>Machine Learning Specialization</h3>
+                    <p style="color: var(--text-secondary); font-size: 13px; margin-bottom: var(--space-16);">Dive from calculus prerequisites up to deep neural architectures. Tailors to your responses dynamically.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                      <span style="font-size: 12px; color: var(--text-muted);">24 lessons · 48 hours</span>
+                      <button class="btn btn-primary lib-btn-continue-ml">Enroll & Start</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Standard courses grid -->
+              <div class="lib-courses-title-row" style="margin-bottom: var(--space-16); margin-top: var(--space-32);">
+                <h3>All Available Tech Courses</h3>
+              </div>
+
+              <div class="lib-courses-grid">
+                
+                <!-- Course Card 1 -->
+                <div class="card card-hover lib-course-card">
+                  <div class="course-thumb">
+                    <span class="thumb-icon">🐍</span>
+                  </div>
+                  <div class="course-body">
+                    <span class="badge badge-track" style="margin-bottom: 8px;">Engineering</span>
+                    <h4>Python Software Engineering</h4>
+                    <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 12px;">Construct test suites, asynchronous queues, and clean OOP structures.</p>
+                    <div style="display: flex; justify-content: space-between; font-size: 11px; color: var(--text-muted); margin-bottom: var(--space-16);">
+                      <span>Beginner · 8 hours</span>
+                      <span>★★★★★</span>
+                    </div>
+                    <button class="btn btn-ghost" style="width: 100%;">Enroll</button>
+                  </div>
+                </div>
+
+                <!-- Course Card 2 -->
+                <div class="card card-hover lib-course-card">
+                  <div class="course-thumb">
+                    <span class="thumb-icon">📊</span>
+                  </div>
+                  <div class="course-body">
+                    <span class="badge badge-track" style="margin-bottom: 8px;">Data & AI</span>
+                    <h4>Statistics and Data Visualization</h4>
+                    <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 12px;">Hypothesis metrics, distribution scales, and clean matplotlib layouts.</p>
+                    <div style="display: flex; justify-content: space-between; font-size: 11px; color: var(--text-muted); margin-bottom: var(--space-16);">
+                      <span>Intermediate · 12 hours</span>
+                      <span>★★★★☆</span>
+                    </div>
+                    <button class="btn btn-ghost" style="width: 100%;">Enroll</button>
+                  </div>
+                </div>
+
+                <!-- Course Card 3 -->
+                <div class="card card-hover lib-course-card">
+                  <div class="course-thumb">
+                    <span class="thumb-icon">🛡️</span>
+                  </div>
+                  <div class="course-body">
+                    <span class="badge badge-track" style="margin-bottom: 8px;">Security</span>
+                    <h4>Web Application Security</h4>
+                    <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 12px;">Audit SQL injections, CSRF tokens, and cross-site scripting vulnerabilities.</p>
+                    <div style="display: flex; justify-content: space-between; font-size: 11px; color: var(--text-muted); margin-bottom: var(--space-16);">
+                      <span>Advanced · 16 hours</span>
+                      <span>★★★★★</span>
+                    </div>
+                    <button class="btn btn-ghost" style="width: 100%;">Enroll</button>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 5: LESSON VIEWER
+             ========================================== -->
+        <section id="screen-lesson" class="screen-container">
+          <div class="lesson-viewer-layout">
+            
+            <!-- Left panel: outline sidebar -->
+            <div class="lesson-outline-panel">
+              <div class="outline-header">
+                <span style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Syllabus</span>
+                <h4 style="font-size: 14px;">ML Fundamentals</h4>
+              </div>
+              <div class="outline-scroll">
+                
+                <!-- Module 1 -->
+                <div class="outline-module expanded">
+                  <button class="module-title-btn">
+                    <span>Module 1: Foundations</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                  <ul class="module-lesson-list">
+                    <li class="completed">
+                      <span class="check-dot">✓</span>
+                      <span class="title">1.1 Linear Algebra Overview</span>
+                    </li>
+                    <li class="completed">
+                      <span class="check-dot">✓</span>
+                      <span class="title">1.2 Calculus Prerequisites</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Module 2 -->
+                <div class="outline-module expanded">
+                  <button class="module-title-btn">
+                    <span>Module 2: Optimization</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                  <ul class="module-lesson-list">
+                    <li class="completed">
+                      <span class="check-dot">✓</span>
+                      <span class="title">2.1 Cost Functions</span>
+                    </li>
+                    <li class="active">
+                      <span class="active-indicator"></span>
+                      <span class="title">2.2 Gradient Descent Part 2</span>
+                    </li>
+                    <li class="locked">
+                      <span class="lock-icon">🔒</span>
+                      <span class="title">2.3 Neural Architecture</span>
+                    </li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Center panel: Main lesson text & code -->
+            <div class="lesson-content-panel">
+              <!-- Lesson Breadcrumb header -->
+              <div class="content-header">
+                <span class="breadcrumb" style="font-size: 12px; color: var(--text-secondary);">Course > Module 2 > Lesson 2.2</span>
+                <div class="progress-bar-wrap" style="width: 140px; display: flex; align-items: center; gap: 8px;">
+                  <div class="progress-container" style="height: 6px;"><div class="progress-bar" style="width: 64%;"></div></div>
+                  <span style="font-size: 11px; color: var(--text-muted);">64%</span>
+                </div>
+              </div>
+
+              <!-- Main Reading Canvas -->
+              <div class="content-canvas">
+                <span class="badge badge-track" style="margin-bottom: 8px;">Optimization</span>
+                <h2>Gradient Descent — Part 2: Multivariable Updates</h2>
+                <div class="author-meta" style="font-size: 12px; color: var(--text-muted); margin-bottom: 24px;">Written by Edvolve AI • Updated May 30, 2026</div>
+
+                <div class="text-block">
+                  <p>In single-variable calculus, we look at the derivative to step down the slope. For models containing millions of weights, we need the <b>gradient</b> vector (denoted by $\nabla J$). The gradient vectors contain the partial derivatives with respect to each independent variable weight.</p>
+                </div>
+
+                <!-- Custom Video Player Mockup -->
+                <div class="card lesson-video-card" style="padding: 0; margin-bottom: var(--space-24);">
+                  <div class="video-container-mock">
+                    <div class="video-overlay-play">
+                      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: #FFFFFF;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                    </div>
+                    <span style="position: absolute; bottom: 8px; left: 8px; font-size: 11px; background: rgba(0,0,0,0.6); padding: 2px 6px; border-radius: 4px;">Video: Gradient Step Geometry (3:45)</span>
+                  </div>
+                </div>
+
+                <!-- Code block syntax highlight -->
+                <div class="lesson-code-block" style="margin-bottom: var(--space-24);">
+                  <div class="code-header" style="display: flex; justify-content: space-between; padding: 6px 16px; font-size: 11px; color: var(--text-secondary); background: var(--bg-surface-2); border-bottom: 0.5px solid var(--border-color);">
+                    <span>Python</span>
+                    <button class="btn-text btn-copy-code" style="font-size: 10px; color: var(--text-muted);">Copy Code</button>
+                  </div>
+                  <pre style="margin: 0; padding: 16px; background-color: #0B0C10; overflow-x: auto; border-radius: 0 0 var(--radius-sm) var(--radius-sm);"><code style="font-family: var(--font-code); color: #C9D1D9;"><span style="color: #FF7B72;">def</span> <span style="color: #D2A8FF;">gradient_descent_step</span>(weights, gradients, learning_rate):
+    <span style="color: #8B949E;"># Update weights in opposite direction of gradient</span>
+    updated_weights = weights - (learning_rate * gradients)
+    <span style="color: #FF7B72;">return</span> updated_weights</code></pre>
+                </div>
+
+                <!-- Callout block -->
+                <div class="card card-ai alert-info" style="margin-bottom: var(--space-32);">
+                  <div style="font-weight: 600; margin-bottom: 4px;">💡 Key Intuition</div>
+                  <p style="margin: 0; font-size: 13px; color: var(--text-secondary);">If the gradient component is positive, the function values rise as that weight increases. Thus, we subtract the gradient value to travel down to the local minimum value.</p>
+                </div>
+
+                <!-- Bottom Navigation Buttons -->
+                <div class="lesson-bottom-nav">
+                  <button class="btn btn-ghost">Previous Lesson</button>
+                  <button class="btn btn-secondary btn-lesson-complete">Mark as Complete</button>
+                  <button class="btn btn-primary btn-lesson-next-quiz">Next: Quiz</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right panel: Interactive AI Tutor Sidebar Drawer -->
+            <div class="lesson-tutor-drawer">
+              <div class="tutor-header">
+                <div style="display: flex; align-items: center; gap: 8px;">
+                  <div class="ai-avatar-circle small animated-pulse-glow">AI</div>
+                  <div>
+                    <h4 style="font-size: 14px;">Edvolve AI</h4>
+                    <span style="font-size: 10px; color: var(--color-secondary);">● online</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Message container -->
+              <div class="tutor-chat-scroll" id="lesson-tutor-chat-box">
+                <span class="context-pill">Context: Gradient Descent Part 2</span>
+                
+                <div class="chat-bubble ai">
+                  Hello Alex! I see you are reading about gradient updates. Let me know if you want me to write an analogy or create a small quiz question to check details.
+                </div>
+              </div>
+
+              <!-- Quick prompt suggestions -->
+              <div class="tutor-pills-row" id="lesson-quick-pills">
+                <button class="tutor-pill-btn" data-text="Explain it differently">Explain it differently</button>
+                <button class="tutor-pill-btn" data-text="Give me an example">Give me an example</button>
+              </div>
+
+              <!-- Input text box -->
+              <div class="tutor-input-wrap">
+                <input type="text" class="input-field" placeholder="Ask Edvolve AI anything..." id="lesson-tutor-input-field">
+                <button class="btn btn-primary btn-icon" id="lesson-btn-send-tutor">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 6: QUIZ SCREEN
+             ========================================== -->
+        <section id="screen-quiz" class="screen-container">
+          <div class="quiz-engine-focused">
+            
+            <!-- Focused Top bar -->
+            <div class="quiz-topbar">
+              <span style="font-weight: 600;">ML Fundamentals - Quiz 2</span>
+              <button class="btn btn-ghost btn-exit-quiz" style="min-height: 36px; padding: 6px 14px;">Exit Quiz</button>
+            </div>
+
+            <!-- Global tiny top progress bar -->
+            <div class="progress-container" style="height: 4px; border-radius: 0;">
+              <div class="progress-bar" id="quiz-global-progress" style="width: 30%;"></div>
+            </div>
+            
+            <div class="quiz-focus-width">
+              <div id="quiz-question-view">
+                <div style="text-align: center; margin-bottom: var(--space-24);">
+                  <span class="badge badge-track" style="margin-bottom: 8px;">Backpropagation</span>
+                  <div style="font-size: 13px; color: var(--text-secondary);" id="quiz-step-label">Question 3 of 10</div>
+                </div>
+
+                <div class="card quiz-question-block" style="text-align: center; margin-bottom: var(--space-32);">
+                  <h2 id="quiz-question-text" style="font-weight: 600; font-size: 22px; line-height: 1.4;">If $y = f(u)$ and $u = g(x)$, which equation correctly expresses the derivative $dy/dx$ using the chain rule?</h2>
+                </div>
+
+                <!-- Answer options -->
+                <div class="quiz-options-stack" id="quiz-options-container">
+                  <!-- JavaScript items -->
+                </div>
+
+                <!-- Hint -->
+                <div style="text-align: center; margin-top: 16px;">
+                  <button class="btn-text" id="quiz-hint-toggle" style="font-size: 13px; color: var(--text-secondary);">I am not sure — show me a hint</button>
+                  <div id="quiz-hint-card" class="card" style="display: none; text-align: left; padding: 12px 16px; margin-top: 12px; font-size: 13px; background-color: rgba(45, 91, 227, 0.05); border-color: rgba(45, 91, 227, 0.1);">
+                    💡 The chain rule multiplies the derivative of the outer function by the derivative of the inner function.
+                  </div>
+                </div>
+
+                <button class="btn btn-primary" id="btn-quiz-submit" style="width: 100%; margin-top: 32px; font-weight: 600;">Submit Answer</button>
+              </div>
+
+              <!-- End of Quiz Statistics Screen (Starts Hidden) -->
+              <div id="quiz-end-view" style="display: none; text-align: center;">
+                <div style="display: inline-block; margin-bottom: var(--space-24);">
+                  <svg class="progress-ring-svg" width="120" height="120">
+                    <circle class="progress-ring-circle-bg" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                    <circle class="progress-ring-circle" stroke="var(--color-accent)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" style="stroke-dashoffset: 147;"/> <!-- 61% -->
+                  </svg>
+                  <div style="font-size: 32px; font-weight: 700; color: var(--text-primary); margin-top: -82px; margin-bottom: 24px;">61%</div>
+                </div>
+
+                <h2 style="margin-bottom: var(--space-12);">Quiz Complete — here is what we learned</h2>
+                
+                <table class="quiz-breakdown-table" style="width: 100%; margin-bottom: var(--space-32); border-collapse: collapse; text-align: left;">
+                  <thead>
+                    <tr style="border-bottom: 0.5px solid var(--border-color); color: var(--text-secondary); font-size: 12px;">
+                      <th style="padding: var(--space-8) 0;">Section</th>
+                      <th style="padding: var(--space-8) 0;">Score</th>
+                      <th style="padding: var(--space-8) 0;">Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td style="padding: 12px 0; font-weight: 500;">Python Basics</td>
+                      <td style="color: var(--color-secondary); font-weight: 600;">88%</td>
+                      <td><span class="badge badge-mastery-high">Strong</span></td>
+                    </tr>
+                    <tr>
+                      <td style="padding: 12px 0; font-weight: 500;">Calculus Fundamentals</td>
+                      <td style="color: var(--color-accent); font-weight: 600;">65%</td>
+                      <td><span class="badge badge-mastery-mid">Improving</span></td>
+                    </tr>
+                    <tr>
+                      <td style="padding: 12px 0; font-weight: 500;">Backpropagation connection</td>
+                      <td style="color: var(--color-error); font-weight: 600;">30%</td>
+                      <td><span class="badge badge-mastery-low" style="background-color: rgba(245, 158, 11, 0.1); color: var(--color-accent);">Opportunity</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <div class="card card-ai" style="text-align: left; margin-bottom: var(--space-32);">
+                  <div style="display: flex; gap: 12px;">
+                    <div class="ai-avatar-circle small">AI</div>
+                    <p style="font-size: 13px; margin-bottom: 0; color: var(--text-secondary);">"Alex, you have a strong grasp of activation functions and loss functions. <b>Backpropagation</b> is where things got unclear — specifically the chain rule connection. I have added a focused session to your learning path to rebuild this."</p>
+                  </div>
+                </div>
+
+                <div style="display: flex; gap: 16px;">
+                  <button class="btn btn-primary btn-quiz-rebuild-trigger" style="flex: 1;">Work on weak areas now</button>
+                  <button class="btn btn-ghost btn-quiz-dashboard" style="flex: 1;">Continue to next lesson</button>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 7: COMPREHENSION TRACE
+             ========================================== -->
+        <section id="screen-trace" class="screen-container">
+          <div class="trace-view-layout">
+            
+            <div class="trace-header">
+              <div class="ai-avatar-circle animated-pulse-glow" style="margin: 0 auto 12px auto;">AI</div>
+              <h2 id="trace-main-title">Let's find exactly where things got unclear, Alex.</h2>
+              <p id="trace-sub-title" style="color: var(--text-secondary);">This is not a test. The more honest you are, the better I can target explanations.</p>
+            </div>
+
+            <!-- Concept Chain Node Visual -->
+            <div class="concept-chain-canvas">
+              <div class="chain-nodes-row" id="trace-chain-nodes">
+                <!-- Node 1 -->
+                <div class="node-wrapper">
+                  <div class="chain-node active-mastered">Mathematics</div>
+                  <div class="node-percentage">100%</div>
+                </div>
+                <div class="chain-arrow">→</div>
+                
+                <!-- Node 2 -->
+                <div class="node-wrapper">
+                  <div class="chain-node active-mastered">Calculus</div>
+                  <div class="node-percentage">84%</div>
+                </div>
+                <div class="chain-arrow">→</div>
+                
+                <!-- Node 3 -->
+                <div class="node-wrapper">
+                  <div class="chain-node active-mastered">Chain Rule</div>
+                  <div class="node-percentage">80%</div>
+                </div>
+                <div class="chain-arrow">→</div>
+
+                <!-- Node 4 (Breakdown) -->
+                <div class="node-wrapper">
+                  <div class="chain-node active-breakdown">Backprop</div>
+                  <div class="node-percentage" style="color: var(--color-accent);">30%</div>
+                </div>
+                <div class="chain-arrow">→</div>
+
+                <!-- Node 5 -->
+                <div class="node-wrapper">
+                  <div class="chain-node locked">Weights</div>
+                  <div class="node-percentage">--</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phase 1: Diagnostic Question -->
+            <div class="trace-interactive-card-area" id="trace-diagnostic-area">
+              <div class="card trace-card" style="max-width: 600px; margin: 0 auto;">
+                <span class="badge badge-track" style="margin-bottom: var(--space-12);">Diagnostic Query</span>
+                <h3 style="font-size: 18px; margin-bottom: 24px; font-weight: 500;">Do you understand how to apply the chain rule to write the derivative of nested function $f(g(x))$?</h3>
+                
+                <div class="trace-decision-btns">
+                  <button class="btn btn-outline-primary btn-trace-choice" data-choice="yes" style="border-color: var(--color-secondary); color: var(--color-secondary);">Yes, I understand this</button>
+                  <button class="btn btn-outline-primary btn-trace-choice" data-choice="sort" style="border-color: var(--color-accent); color: var(--color-accent);">Sort of — I am not sure</button>
+                  <button class="btn btn-outline-primary btn-trace-choice" data-choice="no" style="border-color: var(--color-error); color: var(--color-error);">No, this is unclear</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phase 2: Rebuild Area (Hidden initially) -->
+            <div class="trace-interactive-card-area" id="trace-rebuild-area" style="display: none;">
+              <div class="card card-ai" style="max-width: 700px; margin: 0 auto; text-align: left; border-left: 4px solid var(--color-primary);">
+                <div style="font-weight: 600; color: var(--color-accent); margin-bottom: 8px; font-size: 15px;">Found it.</div>
+                <p style="font-size: 14px; color: var(--text-primary); margin-bottom: 24px;">"You understand the chain rule, but applying it within computational neural networks to pass gradients backwards is where it broke down. That is a very specific gap and we can close it quickly. Let's rebuild that bridge together."</p>
+
+                <!-- Rebuild Explanation Box -->
+                <div class="rebuild-explanation-text" style="background-color: var(--bg-surface-2); padding: var(--space-16); border-radius: var(--radius-sm); font-size: 14px; color: var(--text-secondary); margin-bottom: 24px;">
+                  <b>Neural Net Analogy:</b> Imagine a bucket brigade passing water. If the person at the end spills half, the error passes back to the source. The chain rule tells each student in the line how much their specific bucket handoff contributed to the final spill. Mathematically:
+                  <div style="font-family: var(--font-code); color: var(--text-primary); text-align: center; margin: 12px 0;">dLoss/dWeight = (dLoss/dOutput) * (dOutput/dWeight)</div>
+                </div>
+
+                <!-- Explain it Back box -->
+                <div class="explain-it-back-wrap" style="border-top: 0.5px solid var(--border-color); padding-top: var(--space-16);">
+                  <div class="input-label" style="margin-bottom: var(--space-12);">Now it's your turn: In your own words, explain what backpropagation does during training.</div>
+                  <textarea class="input-field" style="width: 100%; min-height: 100px; font-family: var(--font-body); resize: none; margin-bottom: var(--space-16);" id="trace-student-explain-field" placeholder="Type your explanation here..."></textarea>
+                  <button class="btn btn-primary" id="trace-btn-submit-explanation">I have explained it</button>
+                </div>
+
+                <!-- AI Evaluation Feedback -->
+                <div id="trace-ai-evaluation-box" style="display: none; margin-top: var(--space-24); padding-top: var(--space-16); border-top: 0.5px dashed var(--border-color);">
+                  <div style="display: flex; align-items: flex-start; gap: 12px;">
+                    <div class="ai-avatar-circle small">AI</div>
+                    <div>
+                      <div style="font-weight: 600; color: var(--color-secondary); margin-bottom: 4px;" id="trace-evaluation-status">Your understanding is solid now!</div>
+                      <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 12px;" id="trace-evaluation-comment">"Notice how you explained the flow of error backwards — that is exactly right. I've updated your mastery mapping."</p>
+                      
+                      <!-- Animated Mastery Ring Update visual -->
+                      <div style="display: flex; align-items: center; gap: var(--space-12);">
+                        <span style="font-size: 12px; color: var(--text-muted);">Backpropagation Mastery:</span>
+                        <span style="font-weight: bold; text-decoration: line-through; color: var(--color-accent); font-size: 12px;">30%</span>
+                        <span style="font-weight: bold; color: var(--color-secondary); font-size: 14px;">➔ 65%</span>
+                        <span class="badge badge-mastery-mid">Improving</span>
+                      </div>
+
+                      <button class="btn btn-primary" style="margin-top: 16px; min-height: 38px;" id="trace-btn-finish">Continue learning path</button>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 8: AI TUTOR — FULL CHAT VIEW
+             ========================================== -->
+        <section id="screen-tutor" class="screen-container">
+          <div class="tutor-full-layout">
+            
+            <!-- Left panel: Conversation history lists -->
+            <div class="tutor-history-panel">
+              <div style="padding: var(--space-16); border-bottom: 0.5px solid var(--border-color);">
+                <button class="btn btn-primary" style="width: 100%; min-height: 38px;">New Conversation</button>
+                <div style="margin-top: var(--space-12); position: relative;">
+                  <input type="text" placeholder="Search chats..." class="input-field" style="width: 100%; min-height: 36px; padding: 6px 12px;">
+                </div>
+              </div>
+
+              <div class="history-scroll">
+                <div class="history-group">
+                  <div class="group-title">ML Fundamentals</div>
+                  <ul class="history-list">
+                    <li class="active">
+                      <div class="title">Gradient Descent Math</div>
+                      <div class="time">10:45 AM</div>
+                    </li>
+                    <li>
+                      <div class="title">What is Cost Function?</div>
+                      <div class="time">Yesterday</div>
+                    </li>
+                  </ul>
+                </div>
+                
+                <div class="history-group">
+                  <div class="group-title">Python Basics</div>
+                  <ul class="history-list">
+                    <li>
+                      <div class="title">For Loops vs List Comprehension</div>
+                      <div class="time">May 25</div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Center panel: Main Conversation Box -->
+            <div class="tutor-chat-panel">
+              <div class="chat-header">
+                <div>
+                  <h3 style="font-size: 15px; font-weight: 600;">Gradient Descent — ML Fundamentals</h3>
+                  <span style="font-size: 11px; color: var(--text-muted);">Session started May 30, 2026</span>
+                </div>
+                <button class="btn-text" aria-label="Archive chat">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                </button>
+              </div>
+
+              <div class="chat-messages-container" id="tutor-chat-messages">
+                
+                <!-- Message 1 -->
+                <div class="tutor-msg-row ai">
+                  <div class="msg-avatar" style="background-color: var(--color-primary);">AI</div>
+                  <div class="msg-box-wrap">
+                    <div class="msg-box">
+                      "Hello Alex! I see you completed the calculus diagnostics. Let me know if you want me to write an example-based explanation of <b>cost function derivatives</b> or start a quick practice quiz to review coordinates."
+                    </div>
+                    <span class="msg-time">10:42 AM</span>
+                  </div>
+                </div>
+
+                <!-- Message 2 -->
+                <div class="tutor-msg-row student">
+                  <div class="msg-avatar" style="background-color: var(--color-secondary); color: #0F1117;">AM</div>
+                  <div class="msg-box-wrap">
+                    <div class="msg-box">
+                      Can you write a small Python block representing gradient descent update for a single weight?
+                    </div>
+                    <span class="msg-time">10:44 AM</span>
+                  </div>
+                </div>
+
+                <!-- Message 3 -->
+                <div class="tutor-msg-row ai">
+                  <div class="msg-avatar" style="background-color: var(--color-primary);">AI</div>
+                  <div class="msg-box-wrap">
+                    <div class="msg-box">
+                      Certainly! Here is how we update a weight $w$ given gradient $dw$ and a learning rate $\alpha$:
+                      
+                      <pre style="margin: 8px 0; padding: 12px; background-color: #0B0C10; overflow-x: auto; border-radius: var(--radius-sm); font-size: 12px; font-family: var(--font-code); color: #C9D1D9;"><code>w = w - (learning_rate * dw)</code></pre>
+                      
+                      If $dw$ is positive, it means the error rises as $w$ increases. Thus we reduce $w$ to decrease the error.
+                    </div>
+                    <span class="msg-time">10:45 AM</span>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Chat Input panel -->
+              <div class="chat-input-sticky">
+                <div class="chat-input-pills" id="tutor-chat-pills">
+                  <button class="chat-pill" data-text="Give me a practice question">Give me a practice question</button>
+                  <button class="chat-pill" data-text="Summarise what I know so far">Summarise what I know</button>
+                </div>
+                <div class="chat-input-field-row">
+                  <button class="btn btn-ghost btn-icon" style="border: none;" aria-label="Attach file">📎</button>
+                  <input type="text" class="input-field" placeholder="Ask Edvolve AI anything..." style="flex: 1;" id="tutor-chat-input-field">
+                  <button class="btn btn-primary btn-icon" id="tutor-chat-btn-send">➔</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right panel: Student Context Info -->
+            <div class="tutor-context-panel">
+              <div class="card context-card" style="margin-bottom: var(--space-16);">
+                <h4 style="font-size: 12px; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 8px;">Active Curriculum</h4>
+                <div style="font-size: 15px; font-weight: 600; color: var(--text-primary);">ML Fundamentals</div>
+                <div style="font-size: 13px; color: var(--text-secondary); margin-bottom: 8px;">Lesson 2.2: Gradient Descent</div>
+                <div class="progress-container" style="height: 6px;"><div class="progress-bar" style="width: 64%;"></div></div>
+              </div>
+
+              <div class="card context-card" style="margin-bottom: var(--space-16);">
+                <h4 style="font-size: 12px; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 12px;">Student Profile Map</h4>
+                <div style="margin-bottom: 8px;">
+                  <span style="font-size: 11px; color: var(--text-muted);">Strong Areas:</span>
+                  <div style="display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px;">
+                    <span class="badge badge-mastery-high" style="font-size: 10px;">Python</span>
+                    <span class="badge badge-mastery-high" style="font-size: 10px;">Statistics</span>
+                  </div>
+                </div>
+                <div>
+                  <span style="font-size: 11px; color: var(--text-muted);">Opportunities:</span>
+                  <div style="display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px;">
+                    <span class="badge badge-mastery-low" style="font-size: 10px; background-color: rgba(245, 158, 11, 0.1); color: var(--color-accent);">Gradient Descent</span>
+                    <span class="badge badge-mastery-low" style="font-size: 10px; background-color: rgba(245, 158, 11, 0.1); color: var(--color-accent);">Backprop</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 9: STUDY GROUPS PAGE
+             ========================================== -->
+        <section id="screen-groups" class="screen-container">
+          <div class="groups-view-layout">
+            
+            <div class="groups-header">
+              <h2>My Study Group</h2>
+              <p style="color: var(--text-secondary);">Collaborate on projects, share notes, and fill knowledge gaps with group tutoring.</p>
+            </div>
+
+            <!-- Group details banner -->
+            <div class="card card-hover group-banner-card" style="margin-bottom: var(--space-24);">
+              <div class="banner-top">
+                <div>
+                  <h3 style="font-size: 18px; margin-bottom: 4px;">The Neural Nets</h3>
+                  <div style="display: flex; align-items: center; gap: 8px;">
+                    <span class="badge badge-mastery-high" style="text-transform: none;">97% Topic Coverage</span>
+                    <span style="font-size: 12px; color: var(--text-muted);">Last Active: 2 hours ago</span>
+                  </div>
+                </div>
+                
+                <div style="display: flex; gap: 12px;">
+                  <button class="btn btn-primary" id="groups-btn-chat">Open Chat</button>
+                  <button class="btn btn-ghost" id="groups-btn-workspace">Workspace</button>
+                </div>
+              </div>
+
+              <!-- Roles mapping row -->
+              <div class="member-roles-row" style="margin-top: var(--space-24); border-top: 0.5px solid var(--border-color); padding-top: var(--space-16);">
+                <div class="member-role-item">
+                  <div class="avatar" style="background-color: var(--color-primary);">AM</div>
+                  <div class="role-desc">
+                    <div class="name">Alex Mwangi</div>
+                    <div class="role">Python Lead</div>
+                  </div>
+                </div>
+                <div class="member-role-item">
+                  <div class="avatar" style="background-color: var(--color-secondary); color: #0F1117;">KO</div>
+                  <div class="role-desc">
+                    <div class="name">Kevin Ochieng</div>
+                    <div class="role">Statistics Lead</div>
+                  </div>
+                </div>
+                <div class="member-role-item">
+                  <div class="avatar" style="background-color: var(--color-accent);">AT</div>
+                  <div class="role-desc">
+                    <div class="name">Aisha Tanaka</div>
+                    <div class="role">Neural Nets Lead</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Double Columns: Workspace & Chat overlay -->
+            <div class="groups-columns-grid">
+              
+              <!-- Left panel: Group Chat with AI Facilitator -->
+              <div class="card group-chat-panel" id="groups-chat-section">
+                <h4 style="margin-bottom: var(--space-16); border-bottom: 0.5px solid var(--border-color); padding-bottom: 8px;">Group Chat</h4>
+                <div class="group-messages-scroll" id="group-messages-box">
+                  
+                  <div class="g-msg-row">
+                    <div class="g-avatar">KO</div>
+                    <div class="g-body">
+                      <div class="name">Kevin Ochieng <span class="time">10:14 AM</span></div>
+                      <p>Hey everyone, I uploaded my summary on Calculus gradients in the workspace notes. Let me know if it clears up derivatives.</p>
+                    </div>
+                  </div>
+
+                  <div class="g-msg-row">
+                    <div class="g-avatar">AT</div>
+                    <div class="g-body">
+                      <div class="name">Aisha Tanaka <span class="time">10:16 AM</span></div>
+                      <p>Thanks Kevin! Alex, since you lead our Python code scripts, does the weight update formula look correct in our group assignment outline?</p>
+                    </div>
+                  </div>
+
+                  <!-- AI Facilitator Message (soft indigo background) -->
+                  <div class="g-msg-row ai-facilitator" style="background-color: rgba(45, 91, 227, 0.08); border-left: 3px solid var(--color-primary); padding: 12px; border-radius: var(--radius-sm);">
+                    <div class="g-avatar" style="background-color: var(--color-primary);">🤖</div>
+                    <div class="g-body">
+                      <div class="name" style="color: #A5B4FC; font-weight: 600;">Edvolve AI <span class="badge badge-ai" style="font-size: 8px; padding: 1px 4px;">Facilitator</span> <span class="time">10:18 AM</span></div>
+                      <p style="margin-bottom: 0; color: var(--text-secondary);">"Great summary, Kevin! To support that: Alex, based on your profile, here is a visual intuition representing how variables cascade error backwards during backpropagation. Let me know if you would like me to compile a small script."</p>
+                    </div>
+                  </div>
+
+                </div>
+                
+                <div style="display: flex; gap: 8px; margin-top: 16px;">
+                  <input type="text" class="input-field" placeholder="Message group..." style="flex: 1;" id="group-chat-input">
+                  <button class="btn btn-primary" id="group-chat-send">Send</button>
+                </div>
+              </div>
+
+              <!-- Right panel: Workspace Notepad / Assignments -->
+              <div class="card group-workspace-panel" id="groups-workspace-section">
+                <h4 style="margin-bottom: var(--space-16); border-bottom: 0.5px solid var(--border-color); padding-bottom: 8px;">Shared Workspace</h4>
+                
+                <!-- Peer learning trigger card -->
+                <div class="card card-ai alert-info" style="margin-bottom: var(--space-16);">
+                  <div style="font-weight: 600; margin-bottom: 4px;">Peer Learning Opportunity</div>
+                  <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 12px;">Kevin Ochieng is strong in Statistics (an area you are currently building). Would you like to start a peer learning quiz session?</p>
+                  <div style="display: flex; gap: 8px;">
+                    <button class="btn btn-primary" style="min-height: 32px; font-size: 11px; padding: 2px 10px;">Accept</button>
+                    <button class="btn btn-ghost" style="min-height: 32px; font-size: 11px; padding: 2px 10px;">Maybe Later</button>
+                  </div>
+                </div>
+
+                <!-- Assignment details -->
+                <div class="assignment-status-box" style="margin-bottom: var(--space-24);">
+                  <div style="display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 8px;">
+                    <span style="font-weight: 600;">Project: Build a Neural Network</span>
+                    <span style="color: var(--text-muted);">Due: May 31, 2026 (1 day left)</span>
+                  </div>
+                  <div class="progress-container" style="height: 6px; margin-bottom: 12px;"><div class="progress-bar" style="width: 60%;"></div></div>
+                  <ul style="font-size: 12px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 6px; list-style: none;">
+                    <li>✓ <b>Section 1: Data Preprocessing</b> (Assigned to Aisha) - Completed</li>
+                    <li>✓ <b>Section 2: Cost Function Derivative</b> (Assigned to Kevin) - Completed</li>
+                    <li>⌛ <b>Section 3: Weight Update Matrix</b> (Assigned to Alex) - In Progress</li>
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 10: STUDENT PROGRESS PAGE
+             ========================================== -->
+        <section id="screen-progress" class="screen-container">
+          <div class="progress-view-layout">
+            <div class="progress-header">
+              <h2>My Learning Progress</h2>
+              <p style="color: var(--text-secondary);">Understand your current strengths, activity history, and certificates earned.</p>
+            </div>
+
+            <!-- Top Mastery Score widget -->
+            <div class="card progress-mastery-hero" style="margin-bottom: var(--space-32); text-align: center;">
+              <div style="display: inline-block; margin-bottom: 16px;">
+                <svg class="progress-ring-svg" width="140" height="140">
+                  <circle class="progress-ring-circle-bg" stroke-width="10" fill="transparent" r="60" cx="70" cy="70"/>
+                  <circle class="progress-ring-circle" stroke="var(--color-primary)" stroke-width="10" fill="transparent" r="60" cx="70" cy="70" style="stroke-dashoffset: 162;"/> <!-- 57% -->
+                </svg>
+                <div style="font-size: 38px; font-weight: 700; color: var(--text-primary); margin-top: -96px; margin-bottom: 24px;">57%</div>
+              </div>
+              <h3>Overall Mastery Score</h3>
+              <p style="color: var(--text-secondary); font-size: 13px;">Across enrolled curriculum tracks</p>
+              
+              <div class="mastery-tracks-breakdown" style="display: flex; justify-content: center; gap: 48px; border-top: 0.5px solid var(--border-color); margin-top: 24px; padding-top: 16px;">
+                <div>
+                  <span style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Data & AI Track</span>
+                  <div style="font-size: 18px; font-weight: 600; color: var(--color-secondary);">61% Mastery</div>
+                </div>
+                <div>
+                  <span style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Engineering Track</span>
+                  <div style="font-size: 18px; font-weight: 600; color: var(--color-primary);">52% Mastery</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Grid Layout of Comprehension Grid Map -->
+            <div class="progress-sections-grid">
+              
+              <!-- Grid cells -->
+              <div class="card">
+                <h3 style="margin-bottom: var(--space-16); font-size: 16px;">Comprehension Grid Map</h3>
+                <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: var(--space-16);">Click cells to view recommended actions. Pattern overlays indicate access modes.</p>
+                
+                <div class="comprehension-grid-container">
+                  <div class="comp-cell status-high">Python Basics<br><b>88%</b></div>
+                  <div class="comp-cell status-high">Calculus Basics<br><b>80%</b></div>
+                  <div class="comp-cell status-mid">Linear Regression<br><b>65%</b></div>
+                  <div class="comp-cell status-mid">Neural Nets<br><b>55%</b></div>
+                  <div class="comp-cell status-low">Backprop<br><b>30%</b></div>
+                  <div class="comp-cell status-locked">Weights Matrix<br><b>--</b></div>
+                </div>
+              </div>
+
+              <!-- GitHub-style streak calendar grid -->
+              <div class="card">
+                <h3 style="margin-bottom: var(--space-16); font-size: 16px;">Daily Activity Grid</h3>
+                <div class="github-contribution-grid">
+                  <!-- Small activity squares representing study times -->
+                  <div style="display: grid; grid-template-columns: repeat(14, 14px); gap: 4px; justify-content: center; margin-bottom: var(--space-16);" id="streak-grid-host">
+                    <!-- Javascript builds squares -->
+                  </div>
+                </div>
+                <div style="display: flex; justify-content: space-around; text-align: center; border-top: 0.5px solid var(--border-color); padding-top: var(--space-16);">
+                  <div>
+                    <span style="font-size: 20px; font-weight: 700; color: var(--color-accent);">7 Days</span>
+                    <p style="font-size: 11px; color: var(--text-muted); margin-bottom: 0;">Current Streak</p>
+                  </div>
+                  <div>
+                    <span style="font-size: 20px; font-weight: 700; color: var(--text-primary);">14 Days</span>
+                    <p style="font-size: 11px; color: var(--text-muted); margin-bottom: 0;">Longest Streak</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Opportunities & Certifications panel -->
+            <div class="progress-details-columns" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-24); margin-top: var(--space-24);">
+              
+              <!-- Opportunities (Weak areas) -->
+              <div class="card">
+                <h4 style="margin-bottom: var(--space-16); font-size: 15px;">Opportunities to Improve</h4>
+                <div style="display: flex; flex-direction: column; gap: var(--space-12);">
+                  <div class="card" style="padding: 12px 16px; background-color: var(--bg-surface-2); border-left: 3px solid var(--color-accent);">
+                    <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px;">
+                      <span style="font-weight: 600; font-size: 13px;">Backpropagation</span>
+                      <span class="badge badge-mastery-low" style="font-size: 9px; padding: 2px 6px;">30% Mastery</span>
+                    </div>
+                    <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 8px;">Recommended action: Revisit gradient step derivation with vector examples.</p>
+                    <button class="btn btn-primary" style="min-height: 32px; font-size: 11px; padding: 2px 10px;" id="prog-btn-start-rebuild">Rebuild Bridge</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Unlocked Certificates -->
+              <div class="card">
+                <h4 style="margin-bottom: var(--space-16); font-size: 15px;">Mastery Certifications</h4>
+                <div class="certificate-item card" style="padding: 12px 16px; background-color: var(--bg-surface-2); display: flex; justify-content: space-between; align-items: center;">
+                  <div>
+                    <div style="font-weight: 600; font-size: 13px;">Python Basics Master</div>
+                    <span style="font-size: 11px; color: var(--text-muted);">Completed May 15, 2026</span>
+                  </div>
+                  <button class="btn btn-ghost" style="min-height: 32px; font-size: 11px; padding: 2px 10px;">Download</button>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 11: TENANT ADMIN DASHBOARD
+             ========================================== -->
+        <section id="screen-admin" class="screen-container">
+          <div class="admin-view-layout">
+            
+            <!-- School Header Bar -->
+            <div class="admin-header-bar">
+              <div class="school-logo-wrap">
+                <span class="school-logo">NTA</span>
+                <div>
+                  <h3 style="font-size: 16px; font-weight: 700;">Nairobi Tech Academy</h3>
+                  <span style="font-size: 11px; color: var(--text-muted);">nairobi.edvolve.com</span>
+                </div>
+              </div>
+              <div style="font-size: 13px; color: var(--text-secondary);">
+                Logged in: <b>Dr. Sarah (Admin)</b>
+              </div>
+            </div>
+
+            <!-- Stats Rows (4 cards) -->
+            <div class="admin-stats-row" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-16); margin-bottom: var(--space-24);">
+              <div class="card text-center" style="padding: var(--space-16);">
+                <span style="font-size: 12px; text-transform: uppercase; color: var(--text-muted);">Total Students</span>
+                <div style="font-size: 28px; font-weight: 700; color: var(--text-primary);">142</div>
+              </div>
+              <div class="card text-center" style="padding: var(--space-16);">
+                <span style="font-size: 12px; text-transform: uppercase; color: var(--text-muted);">Active Today</span>
+                <div style="font-size: 28px; font-weight: 700; color: var(--color-secondary);">38</div>
+              </div>
+              <div class="card text-center" style="padding: var(--space-16);">
+                <span style="font-size: 12px; text-transform: uppercase; color: var(--text-muted);">Class Average Mastery</span>
+                <div style="font-size: 28px; font-weight: 700; color: var(--color-primary);">61%</div>
+              </div>
+              <div class="card text-center" style="padding: var(--space-16); background-color: rgba(239, 68, 68, 0.08); border-color: rgba(239, 68, 68, 0.2);">
+                <span style="font-size: 12px; text-transform: uppercase; color: #EF4444;">At Risk Students</span>
+                <div style="font-size: 28px; font-weight: 700; color: #EF4444;">7</div>
+              </div>
+            </div>
+
+            <!-- Main Layout Split -->
+            <div class="admin-columns-grid" style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-24);">
+              
+              <!-- Heatmap container -->
+              <div class="card">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: var(--space-16);">
+                  <h3>Class Comprehension Heatmap</h3>
+                  <button class="btn btn-ghost" style="min-height: 32px; font-size: 11px; padding: 2px 10px;">Export Heatmap</button>
+                </div>
+                <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 20px;">Displays current student topic mastery. Pattern overlays denote accessibility modes.</p>
+
+                <!-- Heatmap grid matrix mock -->
+                <div class="heatmap-matrix">
+                  <div class="heatmap-header-row">
+                    <div class="heatmap-cell name">Student</div>
+                    <div class="heatmap-cell">Python</div>
+                    <div class="heatmap-cell">Calculus</div>
+                    <div class="heatmap-cell">Regression</div>
+                    <div class="heatmap-cell">Backprop</div>
+                  </div>
+                  
+                  <div class="heatmap-row">
+                    <div class="heatmap-cell name">Alex Mwangi</div>
+                    <div class="heatmap-cell val-high">88%</div>
+                    <div class="heatmap-cell val-high">80%</div>
+                    <div class="heatmap-cell val-mid">65%</div>
+                    <div class="heatmap-cell val-low">30%</div>
+                  </div>
+                  <div class="heatmap-row">
+                    <div class="heatmap-cell name">Kevin Ochieng</div>
+                    <div class="heatmap-cell val-mid">55%</div>
+                    <div class="heatmap-cell val-high">90%</div>
+                    <div class="heatmap-cell val-high">84%</div>
+                    <div class="heatmap-cell val-mid">70%</div>
+                  </div>
+                  <div class="heatmap-row">
+                    <div class="heatmap-cell name">Aisha Tanaka</div>
+                    <div class="heatmap-cell val-high">82%</div>
+                    <div class="heatmap-cell val-mid">60%</div>
+                    <div class="heatmap-cell val-mid">58%</div>
+                    <div class="heatmap-cell val-high">85%</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right: At Risk student widgets list -->
+              <div class="admin-right-sidebar">
+                <div class="card">
+                  <h4 style="margin-bottom: var(--space-16); font-size: 14px; color: #EF4444;">At Risk Students</h4>
+                  
+                  <div class="at-risk-stack" style="display: flex; flex-direction: column; gap: var(--space-12);">
+                    
+                    <div class="card" style="padding: 12px 16px; background-color: var(--bg-surface-2); font-size: 12px;">
+                      <div style="font-weight: 600; margin-bottom: 4px; font-size: 13px;">Aisha Tanaka</div>
+                      <p style="color: var(--text-secondary); margin-bottom: 8px;">Struggling with: <b>Calculus Fundamentals</b> (4 consecutive quiz failures).</p>
+                      <div style="font-size: 11px; color: var(--color-accent); font-weight: 600; margin-bottom: var(--space-12);">AI: Traced back to algebra fractions.</div>
+                      <div style="display: flex; gap: 8px;">
+                        <button class="btn btn-primary" style="min-height: 28px; font-size: 11px; padding: 2px 8px;">Message</button>
+                        <button class="btn btn-ghost" style="min-height: 28px; font-size: 11px; padding: 2px 8px;">Profile</button>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 12: AI GROUPING SCREEN
+             ========================================== -->
+        <section id="screen-grouping" class="screen-container">
+          <div class="ai-grouping-view-layout">
+            
+            <div class="grouping-header-row" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-24);">
+              <div>
+                <h2>AI Group Recommendations</h2>
+                <p style="color: var(--text-secondary); font-size: 13px;">Generated May 30 at 9:14 AM based on active student knowledge maps.</p>
+              </div>
+              <div style="display: flex; gap: var(--space-12);">
+                <button class="btn btn-ghost" id="group-btn-constraints">Regenerate Constraints</button>
+                <button class="btn btn-primary" id="group-btn-approve-all">Approve All Groups</button>
+              </div>
+            </div>
+
+            <!-- Group recommendations lists -->
+            <div class="groups-recommendations-grid" style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-24);">
+              
+              <div class="grouping-cards-stack" style="display: flex; flex-direction: column; gap: var(--space-24);">
+                
+                <!-- Proposed Group Card -->
+                <div class="card proposed-group-card">
+                  <div class="card-header-row" style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: var(--space-16);">
+                    <h3 style="font-size: 16px;">Group 1: "The Neural Nets"</h3>
+                    <span class="badge badge-mastery-high">97% Topic Coverage</span>
+                  </div>
+
+                  <!-- Members avatars and leads -->
+                  <div class="grouping-leads-row" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px;">
+                    <div class="lead-item card" style="padding: 10px; background-color: var(--bg-surface-2); font-size: 12px;">
+                      <div style="font-weight: 600;">Alex Mwangi</div>
+                      <span style="color: var(--color-secondary);">Python & Neural Nets</span>
+                    </div>
+                    <div class="lead-item card" style="padding: 10px; background-color: var(--bg-surface-2); font-size: 12px;">
+                      <div style="font-weight: 600;">Kevin Ochieng</div>
+                      <span style="color: var(--color-secondary);">Statistics & Calculus</span>
+                    </div>
+                    <div class="lead-item card" style="padding: 10px; background-color: var(--bg-surface-2); font-size: 12px;">
+                      <div style="font-weight: 600;">Aisha Tanaka</div>
+                      <span style="color: var(--color-secondary);">Data Preprocessing</span>
+                    </div>
+                  </div>
+
+                  <!-- Why this group description -->
+                  <div class="card card-ai alert-info" style="margin-bottom: var(--space-24);">
+                    <div style="font-weight: 600; margin-bottom: 4px;">Why this group?</div>
+                    <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 0;">"Alex leads on Python where Kevin and Aisha show opportunity gaps. Kevin is strong in Statistics which Alex needs support with. Aisha covers Preprocessing which neither Alex nor Kevin have mastered. Every member teaches and learns."</p>
+                  </div>
+
+                  <!-- Topic Checklist -->
+                  <ul class="group-topics-checklist" style="list-style: none; font-size: 12px; color: var(--text-secondary); display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 24px;">
+                    <li>✓ Python Basics — Alex teaches</li>
+                    <li>✓ Statistics — Kevin teaches</li>
+                    <li>✓ Neural Networks — Alex teaches</li>
+                    <li>✓ Calculus — Kevin teaches</li>
+                    <li>✓ Preprocessing — Aisha teaches</li>
+                  </ul>
+
+                  <!-- Warning Flags if any -->
+                  <div class="card alert-warning" style="margin-bottom: 24px; padding: 10px 14px;">
+                    <span style="font-size: 14px;">⚠️</span>
+                    <span style="font-size: 12px;"><b>Monitor Aisha closely:</b> Aisha shows low engagement in algebra sections. Check week-1 activity.</span>
+                  </div>
+
+                  <div style="display: flex; gap: 12px;">
+                    <button class="btn btn-secondary btn-approve-group-mock" style="min-height: 38px;">Approve Group</button>
+                    <button class="btn btn-ghost btn-modify-group-trigger" style="min-height: 38px;">Modify Members</button>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Right: Group constraints editing panel -->
+              <div class="grouping-sidebar">
+                <div class="card" id="constraints-panel">
+                  <h4 style="margin-bottom: var(--space-16); font-size: 14px;">Grouping Constraints</h4>
+                  
+                  <div class="input-group">
+                    <label class="input-label" style="font-size: 11px;">Max Group Size</label>
+                    <input type="number" class="input-field" value="3" style="min-height: 38px;">
+                  </div>
+                  
+                  <div class="input-group">
+                    <label class="input-label" style="font-size: 11px;">Prioritize Coverage Topic</label>
+                    <select class="input-field" style="min-height: 38px; background-color: var(--bg-surface);">
+                      <option>Backpropagation</option>
+                      <option>Python Code</option>
+                    </select>
+                  </div>
+
+                  <div class="input-group">
+                    <label class="input-label" style="font-size: 11px;">Instructions to AI</label>
+                    <textarea class="input-field" style="min-height: 80px; resize: none; font-size: 12px;" placeholder="e.g. Put the strongest leaders in the groups that need the most support."></textarea>
+                  </div>
+
+                  <button class="btn btn-primary" style="width: 100%; min-height: 38px;">Generate Proposal</button>
+                </div>
+
+                <!-- Live Modifying swap panel (Visible when clicking "Modify Members") -->
+                <div class="card" id="modify-member-panel" style="display: none; border-color: var(--color-primary);">
+                  <h4 style="margin-bottom: 12px; font-size: 14px;">Modify Group Members</h4>
+                  <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 16px;">Swap members to optimize coverage. Real-time impact computes below.</p>
+                  
+                  <div style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; font-size: 12px;">
+                      <span>Alex Mwangi</span>
+                      <button class="btn-text btn-swap-member" data-swap="Alex">Swap</button>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; font-size: 12px;">
+                      <span>Kevin Ochieng</span>
+                      <button class="btn-text btn-swap-member" data-swap="Kevin">Swap</button>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; font-size: 12px;">
+                      <span>Aisha Tanaka</span>
+                      <button class="btn-text btn-swap-member" data-swap="Aisha">Swap</button>
+                    </div>
+                  </div>
+
+                  <!-- live computation mockup -->
+                  <div class="card card-ai" style="padding: 10px; font-size: 11px; background-color: rgba(45, 91, 227, 0.05); margin-bottom: 16px;">
+                    <b>Live AI Impact:</b><br>
+                    <span>Adding Ida N. would bring coverage from 89% to 97%. This reduces Group 4 coverage to 78%.</span>
+                  </div>
+
+                  <button class="btn btn-ghost" style="width: 100%; min-height: 36px; font-size: 12px;" id="modify-btn-close">Close Editor</button>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- ==========================================
+             SCREEN 13: COURSE UPLOAD & MANAGEMENT
+             ========================================== -->
+        <section id="screen-upload" class="screen-container">
+          <div class="course-upload-view-layout">
+            
+            <div class="upload-header">
+              <h2>Course Upload & Management</h2>
+              <p style="color: var(--text-secondary);">Drop textbooks, PDFs, slides, or links. The AI reads content and drafts matching curriculum structures.</p>
+            </div>
+
+            <!-- Upload drag drop zone (Phase 1) -->
+            <div id="upload-drag-zone" class="upload-dropzone">
+              <div class="cloud-icon" style="color: var(--color-primary); font-size: 64px; margin-bottom: var(--space-12);">☁</div>
+              <h3 style="margin-bottom: var(--space-8);">Upload your course content</h3>
+              <p style="color: var(--text-secondary); font-size: 13px; margin-bottom: var(--space-24);">We accept PDF, DOCX, MP4, PowerPoint, Markdown, and YouTube links.</p>
+              
+              <button class="btn btn-primary" id="btn-browse-files">Browse Files</button>
+              
+              <div style="margin-top: var(--space-24); font-size: 13px; color: var(--text-muted);">OR PASTE YOUTUBE LINK</div>
+              <input type="text" class="input-field" placeholder="https://youtube.com/watch?..." style="width: 100%; max-width: 400px; margin-top: 8px;" id="upload-yt-input">
+            </div>
+
+            <!-- Processing visual simulator (Phase 2 - hidden by default) -->
+            <div id="upload-processing-zone" style="display: none; max-width: 500px; margin: 0 auto; text-align: center;">
+              <div class="spinner-visual" style="font-size: 40px; margin-bottom: 16px;">⚙</div>
+              <h3 style="margin-bottom: var(--space-8);">Edvolve AI is parsing your file...</h3>
+              <p style="color: var(--text-secondary); font-size: 13px; margin-bottom: 24px;">Extracting headings, generating quiz vectors, and preparing chatbot indices.</p>
+
+              <ul class="processing-steps-list" style="text-align: left; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 13px;">
+                <li id="upload-proc-1">⌛ Extracting course text...</li>
+                <li id="upload-proc-2">⌛ Analyzing topics and terms...</li>
+                <li id="upload-proc-3">⌛ Generating concept outline...</li>
+                <li id="upload-proc-4">⌛ Building quiz arrays...</li>
+              </ul>
+            </div>
+
+            <!-- Proposed syllabus outline editor (Phase 3 - hidden by default) -->
+            <div id="upload-structure-zone" style="display: none;">
+              <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: var(--space-24);">
+                <h3>AI Proposed Structure</h3>
+                <button class="btn btn-primary" id="btn-save-curriculum">Save Curriculum</button>
+              </div>
+
+              <!-- Proposed tree structures splits -->
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-24);">
+                
+                <div class="card">
+                  <h4 style="margin-bottom: var(--space-16); font-size: 14px;">Outline Tree</h4>
+                  <div class="curriculum-tree-list" id="curriculum-tree-host">
+                    <!-- Javascript populates -->
+                  </div>
+                </div>
+
+                <div class="card">
+                  <h4 style="margin-bottom: 12px; font-size: 14px;">Edit Module Node</h4>
+                  <div class="input-group">
+                    <label class="input-label">Node Title</label>
+                    <input type="text" class="input-field" id="curriculum-node-title" value="1.1 Linear Algebra Foundations">
+                  </div>
+                  <div class="input-group">
+                    <label class="input-label">Duration (Minutes)</label>
+                    <input type="number" class="input-field" id="curriculum-node-duration" value="12">
+                  </div>
+                  <p style="font-size: 12px; color: var(--text-secondary);">Changes apply to the outline tree live. Drag handles in the tree mock placement swaps.</p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+      </div>
+    </div>
+    
+    <!-- Sidebar Toggle Floating Trigger -->
+    <button id="sidebar-toggle-btn" aria-label="Toggle Sidebar Menu">☰</button>
+
+  </div>
+
+  <!-- Router, animation, and screen controllers -->
+  <script type="module" src="./js/app.js"></script>
+  
+</body>
+</html>
