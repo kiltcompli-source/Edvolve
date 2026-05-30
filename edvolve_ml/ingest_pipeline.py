@@ -20,7 +20,7 @@ class CurriculumIngestionPipeline:
     def __init__(self):
         # Swap engine to Gemini 1.5 Pro with low temperature for accurate structured data formatting
         self.llm = ChatGoogleGenerativeAI(
-            model="gemini-1.5-pro",
+            model="models/gemini-2.0-flash",
             temperature=0.1,
             google_api_key=Config.GEMINI_API_KEY
         )

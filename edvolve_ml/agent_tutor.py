@@ -13,17 +13,15 @@ class AgenticTutorService:
         
         # 1. Initialize text embedding model using the stable v1 API path
         self.embeddings = GoogleGenerativeAIEmbeddings(
-            model="text-embedding-004",
-            google_api_key=Config.GEMINI_API_KEY,
-            client_options={"api_version": "v1"}
+            model="models/gemini-embedding-001",
+            google_api_key=Config.GEMINI_API_KEY
         )
         
         # 2. Swap the conversational layer to Gemini 1.5 Flash using the stable v1 API path
         self.llm = ChatGoogleGenerativeAI(
-            model="gemini-1.5-flash",
+            model="models/gemini-2.0-flash",
             temperature=0.3,
-            google_api_key=Config.GEMINI_API_KEY,
-            client_options={"api_version": "v1"}
+            google_api_key=Config.GEMINI_API_KEY
         )
         
         supabase_url = os.getenv("SUPABASE_URL", "")
