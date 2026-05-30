@@ -1,0 +1,7 @@
+.env
+edvolve_ml/.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+.DS_Store

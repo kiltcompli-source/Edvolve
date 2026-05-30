@@ -2,7 +2,7 @@
 import torch
 import torch.nn as nn
 from typing import List, Dict, Any
-from config import db_manager
+from supabase_config import supabase_db_manager as db_manager
 
 class DeepKnowledgeTracer(nn.Module):
     def __init__(self, num_concepts: int, hidden_dim: int):

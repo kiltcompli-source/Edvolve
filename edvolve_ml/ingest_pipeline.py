@@ -1,8 +1,9 @@
 # ingest_pipeline.py
 from typing import List
 from pydantic import BaseModel, Field
-from langchain_openai import ChatOpenAI
-from config import Config
+# Import Gemini client wrapper
+from langchain_google_genai import ChatGoogleGenerativeAI
+from supabase_config import Config
 
 class ConceptGraphNode(BaseModel):
     id: str = Field(description="Unique string slug identifying the concept, e.g., 'backpropagation-foundations'")
@@ -17,18 +18,14 @@ class StructuredCourseOutline(BaseModel):
 
 class CurriculumIngestionPipeline:
     def __init__(self):
-        # High-capability parser model configured with a low temperature for strict structural extraction
-        self.llm = ChatOpenAI(
-            model="gpt-4o",
+        # Swap engine to Gemini 1.5 Pro with low temperature for accurate structured data formatting
+        self.llm = ChatGoogleGenerativeAI(
+            model="gemini-1.5-pro",
             temperature=0.1,
-            openai_api_key=Config.OPENAI_API_KEY
+            google_api_key=Config.GEMINI_API_KEY
         )
 
     def extract_curriculum_blueprint(self, raw_document_text: str) -> StructuredCourseOutline:
-        """
-        Parses raw text from course materials or manuals into structured compliance schemas.
-        Generates a clean topological map of concept dependencies.
-        """
         extraction_prompt_blueprint = """
         Analyze the provided unstructured textbook, course syllabus, or educational reference material.
         Deconstruct this content into a well-defined, multi-tenant compatible learning curriculum blueprint.
@@ -38,6 +35,7 @@ class CurriculumIngestionPipeline:
         The output must strictly conform to the structural properties of the requested JSON schema layout.
         """
 
+        # LangChain handles Pydantic validation for Gemini under the hood
         structured_output_llm = self.llm.with_structured_output(StructuredCourseOutline)
         
         extracted_blueprint = structured_output_llm.invoke([

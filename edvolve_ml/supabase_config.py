@@ -1,35 +1,38 @@
-# config.py
+# supabase_config.py
 import os
-from typing import Dict, Any
+from typing import Dict
 from dotenv import load_dotenv
 from neo4j import GraphDatabase
-from sqlalchemy import create_engine
+from sqlalchemy import create_engine, text
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 load_dotenv()
 
 class Config:
     OPENAI_API_KEY: str = os.getenv("OPENAI_API_KEY", "your-production-key")
-    DATABASE_URL: str = os.getenv("DATABASE_URL", "postgresql://postgres:password@localhost:5432/edvolve")
     
-    # Neo4j Graph Cluster Specifications
+    # Supabase Connection Variables (Use the Connection String provided in your Supabase DB settings)
+    SUPABASE_DB_URL: str = os.getenv("SUPABASE_DB_URL", "postgresql://postgres:[password]@aws-0-us-east-1.pooler.supabase.com:5432/postgres")
+    
+    # Neo4j Graph Configurations
     NEO4J_URI: str = os.getenv("NEO4J_URI", "bolt://localhost:7687")
     NEO4J_USER: str = os.getenv("NEO4J_USER", "neo4j")
     NEO4J_PASSWORD: str = os.getenv("NEO4J_PASSWORD", "password")
 
-    # Edvolve Design Palette Integration for Log/Diagnostic Flag Tracking
+    # Edvolve UI Compliance Mapping
     BRAND_HEX_IDENTITY: Dict[str, str] = {
-        "PRIMARY_INDIGO": "#2D5BE3", # Intelligence, primary CTAs
-        "SECONDARY_EMERALD": "#00C896", # Growth, success metrics
-        "OPPORTUNITY_AMBER": "#F59E0B", # Weaknesses reframed as opportunities
+        "PRIMARY_INDIGO": "#2D5BE3",
+        "SECONDARY_EMERALD": "#00C896",
+        "OPPORTUNITY_AMBER": "#F59E0B",
         "DARK_SURFACE": "#1A1D2E"
     }
 
 Base = declarative_base()
 
-class MultiTenantDatabaseManager:
+class SupabaseMLDatabaseManager:
     def __init__(self):
-        self.engine = create_engine(Config.DATABASE_URL, pool_size=20, max_overflow=10)
+        # Initializing pooled connection pointing directly to Supabase transaction pooler
+        self.engine = create_engine(Config.SUPABASE_DB_URL, pool_size=10, max_overflow=5)
         self.SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=self.engine)
         self._neo4j_driver = None
 
@@ -43,16 +46,16 @@ class MultiTenantDatabaseManager:
 
     def get_tenant_scoped_session(self, tenant_id: str):
         """
-        Enforces tenant-scoped sessions by injecting the operational tenant identity context 
-        directly into the underlying PostgreSQL transaction block context.
+        Retrieves a session and binds the active tenant_id context. 
+        Supabase RLS policies use this context parameter to automatically screen queries.
         """
         session = self.SessionLocal()
-        # Enforce PostgreSQL multi-tenant isolation policy via session parameters
-        session.execute(f"SET LOCAL app.current_tenant_id = '{tenant_id}';")
+        # Set runtime configuration variable evaluated by Supabase RLS policies
+        session.execute(text(f"SET LOCAL request.jwt.claim.tenant_id = '{tenant_id}';"))
         return session
 
     def close_drivers(self):
         if self._neo4j_driver:
             self._neo4j_driver.close()
 
-db_manager = MultiTenantDatabaseManager()
+supabase_db_manager = SupabaseMLDatabaseManager()

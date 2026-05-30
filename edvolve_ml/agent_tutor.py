@@ -1,31 +1,41 @@
 # agent_tutor.py
+import os
 from typing import Dict, Any, List
 from langchain_core.prompts import ChatPromptTemplate
-from langchain_openai import ChatOpenAI, OpenAIEmbeddings
-from langchain_community.vectorstores import PGVector
-from config import Config
+from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
+from langchain_community.vectorstores import SupabaseVectorStore
+from supabase_config import Config
+from supabase import create_client, Client
 
 class AgenticTutorService:
     def __init__(self, tenant_id: str):
         self.tenant_id = tenant_id
-        self.embeddings = OpenAIEmbeddings(openai_api_key=Config.OPENAI_API_KEY)
         
-        # Initialize an adaptive, low-latency conversational model
-        self.llm = ChatOpenAI(
-            model="gpt-4o-mini",
-            temperature=0.3,
-            openai_api_key=Config.OPENAI_API_KEY
+        # 1. Initialize text embedding model using the stable v1 API path
+        self.embeddings = GoogleGenerativeAIEmbeddings(
+            model="text-embedding-004",
+            google_api_key=Config.GEMINI_API_KEY,
+            client_options={"api_version": "v1"}
         )
         
-        # Enforce strict multi-tenant boundary parameters
-        self.connection_string = Config.DATABASE_URL
-        self.collection_name = f"tenant_{tenant_id}_embeddings"
+        # 2. Swap the conversational layer to Gemini 1.5 Flash using the stable v1 API path
+        self.llm = ChatGoogleGenerativeAI(
+            model="gemini-1.5-flash",
+            temperature=0.3,
+            google_api_key=Config.GEMINI_API_KEY,
+            client_options={"api_version": "v1"}
+        )
+        
+        supabase_url = os.getenv("SUPABASE_URL", "")
+        supabase_key = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
+        self.supabase_client: Client = create_client(supabase_url, supabase_key)
 
-    def _initialize_scoped_vector_store(self) -> PGVector:
-        return PGVector(
-            embedding_function=self.embeddings,
-            collection_name=self.collection_name,
-            connection_string=self.connection_string
+    def _initialize_vector_store(self) -> SupabaseVectorStore:
+        return SupabaseVectorStore(
+            client=self.supabase_client,
+            embedding=self.embeddings,
+            table_name="documents",
+            query_name="match_documents"
         )
 
     def generate_tutor_response(
@@ -35,20 +45,20 @@ class AgenticTutorService:
         student_message: str,
         chat_history: List[Any] = []
     ) -> str:
-        """
-        Queries tenant-isolated vector documents to generate a tailored pedagogical response.
-        Ensures that learning gaps are always framed as 'Opportunities for Growth'.
-        """
-        vector_store = self._initialize_scoped_vector_store()
-        search_context = f"Topic: {current_lesson.get('topic', '')}. Instruction: {student_message}"
+        vector_store = self._initialize_vector_store()
+        search_context = f"Topic: {current_lesson.get('topic', '')}. Query: {student_message}"
         
         try:
-            matched_docs = vector_store.similarity_search(search_context, k=2)
+            matched_docs = vector_store.similarity_search(
+                search_context, 
+                k=2,
+                filter={"tenant_id": self.tenant_id} 
+            )
             curriculum_context_str = "\n".join([doc.page_content for doc in matched_docs])
-        except Exception:
+        except Exception as e:
+            print(f"[Supabase Search Error]: {e}")
             curriculum_context_str = "Standard platform foundation guidelines apply."
 
-        # System instructions enforcing Edvolve's core warm, supportive identity guidelines
         system_prompt_blueprint = """
         You are Edvolve AI, the personalized learning assistant.
         Your persona profile parameters: Intelligent, warm, confident, forward-thinking. Never cold or robotic.
